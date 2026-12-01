@@ -168,6 +168,18 @@
       "CreatedAt": "2026-12-01T21:28:51.100Z",
       "File": "yba_skins_pending/3e569563866fd9798b3db304da17a12b13f756dc04a2b8057a42343e0f679f7d/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|OVA Platinum": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "OVA Platinum",
+      "ExportVersion": 6,
+      "SHA256": "9cecb0ceea1ff14cfe7e67bf4f7752e08d4c2fdc7278f93d0e41eb5ffef0ad1f",
+      "Bytes": 330408,
+      "AuraCount": 30,
+      "Instances": 326,
+      "CreatedAt": "2026-12-01T21:37:35.783Z",
+      "File": "yba_skins_pending/101d528db1d1e42a5355ff5c31b608de00ba6d297a8e63cd5110f3aa6f330717/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
