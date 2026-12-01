@@ -156,6 +156,18 @@
       "CreatedAt": "2026-12-01T21:28:30.315Z",
       "File": "yba_skins_pending/8987d9b4039e471bca15d601ea3c2ae9630a3f18670d5fe07467a305295800e2/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen: Bites the Dust|FrostBite": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "FrostBite",
+      "ExportVersion": 6,
+      "SHA256": "23d1aec1e4d189465ae7185f8c06ba3c91f4c3d586a30c098966322b90aac743",
+      "Bytes": 259392,
+      "AuraCount": 30,
+      "Instances": 277,
+      "CreatedAt": "2026-12-01T21:28:51.100Z",
+      "File": "yba_skins_pending/3e569563866fd9798b3db304da17a12b13f756dc04a2b8057a42343e0f679f7d/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
