@@ -144,6 +144,18 @@
       "CreatedAt": "2026-12-01T17:44:38.702Z",
       "File": "yba_skins_pending/7f7f5cc05476f84d0a4ea0d18142b921691b3a80f43866344c15fb24bef9193e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Whitesnake|": {
+      "Stand": "Whitesnake",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "f133bf4b30de6350478016d4417089c3798961d243fc6ddad757ddd99fe7a72a",
+      "Bytes": 242093,
+      "AuraCount": 30,
+      "Instances": 278,
+      "CreatedAt": "2026-12-01T17:45:02.518Z",
+      "File": "yba_skins_pending/e2d3a47d8dd03fe2ece672602be48c20cb70a7a8f863be9ff277684b9375264e/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
