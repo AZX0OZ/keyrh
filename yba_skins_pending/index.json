@@ -612,6 +612,18 @@
       "CreatedAt": "2026-12-01T20:10:36.571Z",
       "File": "yba_skins_pending/c916f799a87d521ffc1c11ef5a90c2a04b4ee9cf3e144e3a8cdf495bc9167355/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Sticky Fingers|": {
+      "Stand": "Sticky Fingers",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "f2a2515ea3dd653b0d4ab8eeb9dfbce6b9144a9c8b78a0d2f5a6aec1039a4a4b",
+      "Bytes": 266089,
+      "AuraCount": 30,
+      "Instances": 248,
+      "CreatedAt": "2026-12-01T20:10:40.023Z",
+      "File": "yba_skins_pending/abb9b2e0e776892dfac71ed5d47a47a006c364aa781b821d1a79d805e937bd75/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
