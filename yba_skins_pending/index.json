@@ -852,6 +852,18 @@
       "CreatedAt": "2026-12-01T21:11:18.490Z",
       "File": "yba_skins_pending/49a5f46a0bdc687be71d36dc35d239f7c590878fdb7fbe65f2039ccd04a4544e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C Love Train|Neco Arc": {
+      "Stand": "D4C Love Train",
+      "Skin": "Neco Arc",
+      "ExportVersion": 6,
+      "SHA256": "ed4e887af14b52c5a09bbf0eb9960f47ac909ea0629d9a9123a67657bd22af89",
+      "Bytes": 191344,
+      "AuraCount": 20,
+      "Instances": 244,
+      "CreatedAt": "2026-12-01T21:11:21.983Z",
+      "File": "yba_skins_pending/438c93a3949a7d6b5b8f98e4d674997aa6450d50d6fb19010deb01e6739af747/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
