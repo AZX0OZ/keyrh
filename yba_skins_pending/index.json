@@ -216,6 +216,18 @@
       "CreatedAt": "2026-12-01T18:06:36.065Z",
       "File": "yba_skins_pending/ff2d08e1d2f2788a73a8d85c11d008db9477fcd1f620ae15d4a9af1855973944/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Anubis|": {
+      "Stand": "Anubis",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "c9889dd35775338f91cf1c816374d3192057da8435738170493b4b7eeebe404a",
+      "Bytes": 31880,
+      "AuraCount": 4,
+      "Instances": 53,
+      "CreatedAt": "2026-12-01T18:06:39.534Z",
+      "File": "yba_skins_pending/46a3befcd340c5ed8053d6a03670337b7cb35239e6d07e1df8d5109566a03ff2/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
