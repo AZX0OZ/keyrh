@@ -588,6 +588,18 @@
       "CreatedAt": "2026-12-01T20:10:29.512Z",
       "File": "yba_skins_pending/570b7423d1a930e4c0c3ffed4d361eb86273f310f8ddbc79a358a3f0af68cf6d/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Cream|": {
+      "Stand": "Cream",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "432e354c152e1291876622dbfc7570d3fa6e633320c280cda3ced06595344c07",
+      "Bytes": 266541,
+      "AuraCount": 20,
+      "Instances": 299,
+      "CreatedAt": "2026-12-01T20:10:32.971Z",
+      "File": "yba_skins_pending/cdd6197e0fb6394fc395b0293d79c13fec6c088864a2a44ce29a0c811fb27ff4/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
