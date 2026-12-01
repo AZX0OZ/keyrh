@@ -828,6 +828,18 @@
       "CreatedAt": "2026-12-01T21:11:11.424Z",
       "File": "yba_skins_pending/05a38de46ea1a6412dc580a630ef2f3626a7fbda68ab16fe1d386b6ead4e5a9c/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Magician's Red|Undead Flare": {
+      "Stand": "Magician's Red",
+      "Skin": "Undead Flare",
+      "ExportVersion": 6,
+      "SHA256": "4372fcd1c78aabb32b82a3ae8ccef7c747ae80aa81d6162df598c99625def284",
+      "Bytes": 253057,
+      "AuraCount": 20,
+      "Instances": 272,
+      "CreatedAt": "2026-12-01T21:11:14.992Z",
+      "File": "yba_skins_pending/beffac3adcf5bc3c50e5e609a4931f17db53f37b445b3c65904657ca1958803a/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
