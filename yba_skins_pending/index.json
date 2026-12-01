@@ -456,6 +456,18 @@
       "CreatedAt": "2026-12-01T19:13:14.694Z",
       "File": "yba_skins_pending/9fd1017d0e1af9615bd8c87a086e907120e6ca96f0f4b58d62ec91108df878a9/model.rbxmx",
       "Status": "pending_review"
+    },
+    "King Crimson|Scarlet Queen": {
+      "Stand": "King Crimson",
+      "Skin": "Scarlet Queen",
+      "ExportVersion": 6,
+      "SHA256": "9fcc03d9d11aacc7a85b72cd9bd98c529527e467db4d6b20d58840fec49ec7e4",
+      "Bytes": 287511,
+      "AuraCount": 40,
+      "Instances": 283,
+      "CreatedAt": "2026-12-01T19:15:19.220Z",
+      "File": "yba_skins_pending/adaa91d795e820f3f459d80b0e052938f7fe8c9314e4e2964287578ef8a8868d/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
