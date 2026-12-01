@@ -624,6 +624,18 @@
       "CreatedAt": "2026-12-01T20:10:40.023Z",
       "File": "yba_skins_pending/abb9b2e0e776892dfac71ed5d47a47a006c364aa781b821d1a79d805e937bd75/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Soft & Wet|Golden & Wet": {
+      "Stand": "Soft & Wet",
+      "Skin": "Golden & Wet",
+      "ExportVersion": 6,
+      "SHA256": "3a2e61e5364d205e6ff621c0b31273402abcc14f28427ff0fbd4948fb58f68b8",
+      "Bytes": 378176,
+      "AuraCount": 60,
+      "Instances": 351,
+      "CreatedAt": "2026-12-01T20:10:43.587Z",
+      "File": "yba_skins_pending/05b72f9ed6ce979b0616bbac7d89fb4ac9b63b9c4f8d0fc16f07d7429fb8e764/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
