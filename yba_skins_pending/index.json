@@ -432,6 +432,18 @@
       "CreatedAt": "2026-12-01T19:12:12.354Z",
       "File": "yba_skins_pending/5e304dbd28ca0ae9aeba4408dea2c181ea3025f67fdba919160f2e19d6f5c48d/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond|Crazy Overseer": {
+      "Stand": "Crazy Diamond",
+      "Skin": "Crazy Overseer",
+      "ExportVersion": 6,
+      "SHA256": "0913a9438ad73d6f89a09d2506a078db01a77757b27ae858443c1e4379eeaaaf",
+      "Bytes": 273697,
+      "AuraCount": 30,
+      "Instances": 282,
+      "CreatedAt": "2026-12-01T19:12:24.192Z",
+      "File": "yba_skins_pending/b3c738bd1e73d2d7201bac595a0561521600e026a98d418b278a44f60e6bd445/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
