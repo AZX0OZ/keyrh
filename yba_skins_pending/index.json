@@ -492,6 +492,18 @@
       "CreatedAt": "2026-12-01T20:10:01.396Z",
       "File": "yba_skins_pending/ac88439f3fa70b986c1deafde2a7c13d9abdb9c37ae7e994c642e064cea2b83a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The Hand|Thanos": {
+      "Stand": "The Hand",
+      "Skin": "Thanos",
+      "ExportVersion": 6,
+      "SHA256": "cbd13d2cc93fedf861e35e04384bd72020862c9b09240bbffe3a7f8215c35c02",
+      "Bytes": 245223,
+      "AuraCount": 10,
+      "Instances": 289,
+      "CreatedAt": "2026-12-01T20:10:04.990Z",
+      "File": "yba_skins_pending/3c62f047e3e378d48982944817fc2f19a221ad0896e16f42c652571a5085214e/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
