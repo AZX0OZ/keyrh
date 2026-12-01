@@ -936,6 +936,606 @@
       "File": "models/5088424e76122890_79f1efe6198ab576.rbxmx",
       "Bytes": 193285,
       "SHA256": "79f1efe6198ab5763887e8ab92490b4b0f91da3e24d9a08c05de0803c90010bc"
+    },
+    "Aerosmith|": {
+      "Stand": "Aerosmith",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "b4230c211d394e1b8a0f7d1d52559e2693478a4da1ef808f3b7bf0d6f7c3eb05",
+      "Bytes": 106939,
+      "AuraCount": 20,
+      "Instances": 104,
+      "File": "models/3eea1884bc049cfe_b4230c211d394e1b.rbxmx"
+    },
+    "Anubis|": {
+      "Stand": "Anubis",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "c9889dd35775338f91cf1c816374d3192057da8435738170493b4b7eeebe404a",
+      "Bytes": 31880,
+      "AuraCount": 4,
+      "Instances": 53,
+      "File": "models/46a3befcd340c5ed_c9889dd35775338f.rbxmx"
+    },
+    "Anubis|Linked Sword": {
+      "Stand": "Anubis",
+      "Skin": "Linked Sword",
+      "ExportVersion": 6,
+      "SHA256": "6dbd82012e4e34bbcad02620a08c37eca06de4f9d6603d55295b10edba2947e8",
+      "Bytes": 25939,
+      "AuraCount": 4,
+      "Instances": 44,
+      "File": "models/ec63691937dbe0d7_6dbd82012e4e34bb.rbxmx"
+    },
+    "C-Moon|": {
+      "Stand": "C-Moon",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "459bed69ff16b675d58d92f701cf2cc1583e08d061b51c5a027b926495327500",
+      "Bytes": 201061,
+      "AuraCount": 30,
+      "Instances": 234,
+      "File": "models/d95fcb1c7f4627cf_459bed69ff16b675.rbxmx"
+    },
+    "C-Moon|Devil Moon": {
+      "Stand": "C-Moon",
+      "Skin": "Devil Moon",
+      "ExportVersion": 6,
+      "SHA256": "cee6baa9afaeb8acb02f36fff056b7a01ec0545562394351ffe3a012dab3358d",
+      "Bytes": 250272,
+      "AuraCount": 30,
+      "Instances": 282,
+      "File": "models/b33719c840ad9b1b_cee6baa9afaeb8ac.rbxmx"
+    },
+    "C-Moon|Vela Nova": {
+      "Stand": "C-Moon",
+      "Skin": "Vela Nova",
+      "ExportVersion": 6,
+      "SHA256": "93d75b3b6be4ffb7add9a108c0bdda9a6f8f68fe62788d1c5fb67e923dd22e97",
+      "Bytes": 366657,
+      "AuraCount": 30,
+      "Instances": 389,
+      "File": "models/1874c6802e0ced32_93d75b3b6be4ffb7.rbxmx"
+    },
+    "Crazy Diamond Requiem|": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "852c34f60a0ed07027339c4b26a1b11c4d8efc5cf9c9b0c3286c7e1f09df26c9",
+      "Bytes": 632414,
+      "AuraCount": 70,
+      "Instances": 531,
+      "File": "models/ac88439f3fa70b98_852c34f60a0ed070.rbxmx"
+    },
+    "Crazy Diamond Requiem|Crazy Overseer Requiem": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Crazy Overseer Requiem",
+      "ExportVersion": 6,
+      "SHA256": "5929f194aa4f989502850e23997c86672d24b11869b1bbcc42924f6f08a09563",
+      "Bytes": 433744,
+      "AuraCount": 40,
+      "Instances": 423,
+      "File": "models/1b673bbff8a20910_5929f194aa4f9895.rbxmx"
+    },
+    "Crazy Diamond|": {
+      "Stand": "Crazy Diamond",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "12b33d67a64f8eb138a6861c306d62e35b40b7440dac85ab999a62bbf96589c5",
+      "Bytes": 197988,
+      "AuraCount": 30,
+      "Instances": 232,
+      "File": "models/5e56d6e2cedcf5e6_12b33d67a64f8eb1.rbxmx"
+    },
+    "Crazy Diamond|Crazy Overseer": {
+      "Stand": "Crazy Diamond",
+      "Skin": "Crazy Overseer",
+      "ExportVersion": 6,
+      "SHA256": "0913a9438ad73d6f89a09d2506a078db01a77757b27ae858443c1e4379eeaaaf",
+      "Bytes": 273697,
+      "AuraCount": 30,
+      "Instances": 282,
+      "File": "models/b3c738bd1e73d2d7_0913a9438ad73d6f.rbxmx"
+    },
+    "Cream|": {
+      "Stand": "Cream",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "432e354c152e1291876622dbfc7570d3fa6e633320c280cda3ced06595344c07",
+      "Bytes": 266541,
+      "AuraCount": 20,
+      "Instances": 299,
+      "File": "models/cdd6197e0fb6394f_432e354c152e1291.rbxmx"
+    },
+    "Cream|Nocturne": {
+      "Stand": "Cream",
+      "Skin": "Nocturne",
+      "ExportVersion": 6,
+      "SHA256": "53ae6139e73a4bd643b6ab3cf598abddb0e9969c17872609b3cbc8a919438424",
+      "Bytes": 230335,
+      "AuraCount": 20,
+      "Instances": 263,
+      "File": "models/7ae57f674c85875c_53ae6139e73a4bd6.rbxmx"
+    },
+    "D4C Love Train|": {
+      "Stand": "D4C Love Train",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "3c1e2317269912e7c16eedae7bebf66e180636320b0ebe95a5508ad60370e88a",
+      "Bytes": 189266,
+      "AuraCount": 20,
+      "Instances": 228,
+      "File": "models/2930df82c752f5f7_3c1e2317269912e7.rbxmx"
+    },
+    "D4C|Triangle Guard": {
+      "Stand": "D4C",
+      "Skin": "Triangle Guard",
+      "ExportVersion": 6,
+      "SHA256": "7eb95906273f556cfcd6d8ffd9bc215956561558a71ce9e073fd081c116f6b5d",
+      "Bytes": 206552,
+      "AuraCount": 20,
+      "Instances": 255,
+      "File": "models/9334d2d1e48ea238_7eb95906273f556c.rbxmx"
+    },
+    "Diver Down|": {
+      "Stand": "Diver Down",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "3ef2d0a5c30a75901a56803bd29799582ce90518750c5be4adac1b1393c548b9",
+      "Bytes": 309069,
+      "AuraCount": 50,
+      "Instances": 321,
+      "File": "models/8ef6595121d3a00e_3ef2d0a5c30a7590.rbxmx"
+    },
+    "Diver Down|Cthulhu": {
+      "Stand": "Diver Down",
+      "Skin": "Cthulhu",
+      "ExportVersion": 6,
+      "SHA256": "c11eac42d9fb0632fc56c0890cb87e69dd2e8239982cc2ac3abde367f96f1678",
+      "Bytes": 189358,
+      "AuraCount": 20,
+      "Instances": 243,
+      "File": "models/ac58f80b51609521_c11eac42d9fb0632.rbxmx"
+    },
+    "Diver Down|Manga Diver Down": {
+      "Stand": "Diver Down",
+      "Skin": "Manga Diver Down",
+      "ExportVersion": 6,
+      "SHA256": "7059f6ba80b97a2175553a5c4c5f01fc7e48d58e9072aed3b5dc62536a112820",
+      "Bytes": 283936,
+      "AuraCount": 40,
+      "Instances": 309,
+      "File": "models/b8c328b5c3b10dbf_7059f6ba80b97a21.rbxmx"
+    },
+    "Gold Experience Requiem|Lord Boros": {
+      "Stand": "Gold Experience Requiem",
+      "Skin": "Lord Boros",
+      "ExportVersion": 6,
+      "SHA256": "068c5c8ed2d96ab91abec293762a1cc2aff095a6d8ef68cd0f4af06fbd40d2d9",
+      "Bytes": 278713,
+      "AuraCount": 31,
+      "Instances": 292,
+      "File": "models/9fd1017d0e1af961_068c5c8ed2d96ab9.rbxmx"
+    },
+    "Gold Experience|": {
+      "Stand": "Gold Experience",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "60c32ef893a3d6e5d768b179acf21ad0c6d7e68557b7246c11c77db91d56600b",
+      "Bytes": 284842,
+      "AuraCount": 30,
+      "Instances": 300,
+      "File": "models/51eb6128db7d24b1_60c32ef893a3d6e5.rbxmx"
+    },
+    "Gold Experience|Biblically Accurate Experience": {
+      "Stand": "Gold Experience",
+      "Skin": "Biblically Accurate Experience",
+      "ExportVersion": 6,
+      "SHA256": "6135d073aefdcd18748018b6558aebb6526f94f991e8a60a9ddb3d7ac565137e",
+      "Bytes": 279866,
+      "AuraCount": 30,
+      "Instances": 295,
+      "File": "models/5db47e6f2798d89d_6135d073aefdcd18.rbxmx"
+    },
+    "Gold Experience|Dead Experience": {
+      "Stand": "Gold Experience",
+      "Skin": "Dead Experience",
+      "ExportVersion": 6,
+      "SHA256": "c782f3ed50e8a67d56fc527b3a3dd9881469f8dff5cc596097a427853370ecff",
+      "Bytes": 204325,
+      "AuraCount": 30,
+      "Instances": 237,
+      "File": "models/91b91df17faa0dc2_c782f3ed50e8a67d.rbxmx"
+    },
+    "Gold Experience|Heaven Spirit": {
+      "Stand": "Gold Experience",
+      "Skin": "Heaven Spirit",
+      "ExportVersion": 6,
+      "SHA256": "9174a401e14e62bd55eda2acca683d801aeb5e5ca5c297d2f57bcafa39ec4133",
+      "Bytes": 254152,
+      "AuraCount": 30,
+      "Instances": 259,
+      "File": "models/7f7f5cc05476f84d_9174a401e14e62bd.rbxmx"
+    },
+    "Hierophant Green|Tentacle Purple": {
+      "Stand": "Hierophant Green",
+      "Skin": "Tentacle Purple",
+      "ExportVersion": 6,
+      "SHA256": "82bde183c071624122acbc4d9fe232323f538e1c082f00bc9fdcfab3315e42fd",
+      "Bytes": 274699,
+      "AuraCount": 20,
+      "Instances": 293,
+      "File": "models/6be6a87683a78840_82bde183c0716241.rbxmx"
+    },
+    "Killer Queen: Bites the Dust|Creeper Queen": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "Creeper Queen",
+      "ExportVersion": 6,
+      "SHA256": "25ae06193dafbd65d621d46bd4319c08c82212a42b0e03b63f710c8ccca564e0",
+      "Bytes": 246767,
+      "AuraCount": 30,
+      "Instances": 270,
+      "File": "models/c916f799a87d521f_25ae06193dafbd65.rbxmx"
+    },
+    "Killer Queen|": {
+      "Stand": "Killer Queen",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "c92d5964195e9f5554425fc22594b2a2e79d4fbaaec075283d1488e48e29ae0c",
+      "Bytes": 199790,
+      "AuraCount": 30,
+      "Instances": 234,
+      "File": "models/dea630cdc95dd485_c92d5964195e9f55.rbxmx"
+    },
+    "King Crimson Requiem|": {
+      "Stand": "King Crimson Requiem",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "0e4a187f0f09f8c86b36e1ce6a9aed322c31d1539dbf0f9a7a72b6c82d42d7ce",
+      "Bytes": 235394,
+      "AuraCount": 23,
+      "Instances": 265,
+      "File": "models/13347845b851cbb7_0e4a187f0f09f8c8.rbxmx"
+    },
+    "King Crimson Requiem|King Crampus": {
+      "Stand": "King Crimson Requiem",
+      "Skin": "King Crampus",
+      "ExportVersion": 6,
+      "SHA256": "7d57430b8924acc0927fd06f4978febd975a30984edb2fd2187bbba48bd52e70",
+      "Bytes": 243076,
+      "AuraCount": 23,
+      "Instances": 270,
+      "File": "models/ff2d08e1d2f2788a_7d57430b8924acc0.rbxmx"
+    },
+    "King Crimson|": {
+      "Stand": "King Crimson",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "b60ba49692df1bd71e2952daa5329f1ada5ec2e63344b0a760a35c1308de7aed",
+      "Bytes": 239869,
+      "AuraCount": 40,
+      "Instances": 261,
+      "File": "models/90dcfedd48b7d4e8_b60ba49692df1bd7.rbxmx"
+    },
+    "King Crimson|Scarlet Queen": {
+      "Stand": "King Crimson",
+      "Skin": "Scarlet Queen",
+      "ExportVersion": 6,
+      "SHA256": "9fcc03d9d11aacc7a85b72cd9bd98c529527e467db4d6b20d58840fec49ec7e4",
+      "Bytes": 287511,
+      "AuraCount": 40,
+      "Instances": 283,
+      "File": "models/adaa91d795e820f3_9fcc03d9d11aacc7.rbxmx"
+    },
+    "Magician's Red|": {
+      "Stand": "Magician's Red",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "c35402ad0a0f14d3819b6bbd5161c9072605e88a06be43dd1204b75f383ee14c",
+      "Bytes": 206095,
+      "AuraCount": 20,
+      "Instances": 191,
+      "File": "models/5e304dbd28ca0ae9_c35402ad0a0f14d3.rbxmx"
+    },
+    "Mr. President|": {
+      "Stand": "Mr. President",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "7207a76311285f27c234b41a175398f468cb3b05cb0ff4ede0b9adcd302b93e1",
+      "Bytes": 27537,
+      "AuraCount": 4,
+      "Instances": 42,
+      "File": "models/f458c4e63652bcf3_7207a76311285f27.rbxmx"
+    },
+    "Purple Haze|": {
+      "Stand": "Purple Haze",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "4f084fef233591868270c3222c470ac1684fee33ccf950515e1cc701d3719715",
+      "Bytes": 257280,
+      "AuraCount": 20,
+      "Instances": 249,
+      "File": "models/9b75b9cb7c45aa29_4f084fef23359186.rbxmx"
+    },
+    "Red Hot Chili Pepper|": {
+      "Stand": "Red Hot Chili Pepper",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "e745369196eddf339599650d6dd06c95dd9f45ee1061a07334ec80eb7719f3c5",
+      "Bytes": 296013,
+      "AuraCount": 40,
+      "Instances": 307,
+      "File": "models/2dd12423c5c57b94_e745369196eddf33.rbxmx"
+    },
+    "Red Hot Chili Pepper|Ice Cold Chili Pepper": {
+      "Stand": "Red Hot Chili Pepper",
+      "Skin": "Ice Cold Chili Pepper",
+      "ExportVersion": 6,
+      "SHA256": "dae5ae40a5b79c126f4020be6ef06925214f3c025e4831514d3bf607e57f4326",
+      "Bytes": 213029,
+      "AuraCount": 20,
+      "Instances": 248,
+      "File": "models/d907c00226ba3b3b_dae5ae40a5b79c12.rbxmx"
+    },
+    "Scary Monsters|": {
+      "Stand": "Scary Monsters",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "8b22d7e7df223d1c8d7072a19c71c3697441b007443de306fa0fb707a726271e",
+      "Bytes": 157696,
+      "AuraCount": 55,
+      "Instances": 113,
+      "File": "models/ac0babf9220f807f_8b22d7e7df223d1c.rbxmx"
+    },
+    "Scary Monsters|Reverse Monsters": {
+      "Stand": "Scary Monsters",
+      "Skin": "Reverse Monsters",
+      "ExportVersion": 6,
+      "SHA256": "ee9888f20356508d903666db76afed2892359cd625f24285433a545304384dff",
+      "Bytes": 420364,
+      "AuraCount": 55,
+      "Instances": 370,
+      "File": "models/bc78f52d6a15e41f_ee9888f20356508d.rbxmx"
+    },
+    "Scary Monsters|Scary Monsters: Retro The World": {
+      "Stand": "Scary Monsters",
+      "Skin": "Scary Monsters: Retro The World",
+      "ExportVersion": 6,
+      "SHA256": "f3e0b56104e8652ba7dbb8dc951512f72f0be8dc1dc38f9a5b7de358d118f603",
+      "Bytes": 391704,
+      "AuraCount": 55,
+      "Instances": 293,
+      "File": "models/d00596bc37fb4cfb_f3e0b56104e8652b.rbxmx"
+    },
+    "Scary Monsters|Xenoraptor": {
+      "Stand": "Scary Monsters",
+      "Skin": "Xenoraptor",
+      "ExportVersion": 6,
+      "SHA256": "745ddea77a9cc154acc242084c9013967ce0d5cf62044a9e7f1deafee64afd85",
+      "Bytes": 380339,
+      "AuraCount": 55,
+      "Instances": 289,
+      "File": "models/4d2bd721f5e26897_745ddea77a9cc154.rbxmx"
+    },
+    "Silver Chariot|": {
+      "Stand": "Silver Chariot",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "87e31a05a5ca2b400c7454d2b13a5376573e8d84f2bfe5479774363a814c4157",
+      "Bytes": 202289,
+      "AuraCount": 30,
+      "Instances": 201,
+      "File": "models/5dc4806287967637_87e31a05a5ca2b40.rbxmx"
+    },
+    "Soft & Wet|": {
+      "Stand": "Soft & Wet",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "d5b6864b38e654789f167de97832096085cbcdf842262c191ebdcdb4a73a1851",
+      "Bytes": 287059,
+      "AuraCount": 60,
+      "Instances": 286,
+      "File": "models/1e6ac78825e2295e_d5b6864b38e65478.rbxmx"
+    },
+    "Soft & Wet|Golden & Wet": {
+      "Stand": "Soft & Wet",
+      "Skin": "Golden & Wet",
+      "ExportVersion": 6,
+      "SHA256": "3a2e61e5364d205e6ff621c0b31273402abcc14f28427ff0fbd4948fb58f68b8",
+      "Bytes": 378176,
+      "AuraCount": 60,
+      "Instances": 351,
+      "File": "models/05b72f9ed6ce979b_3a2e61e5364d205e.rbxmx"
+    },
+    "Star Platinum: The World|Star Waifu: The World": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Star Waifu: The World",
+      "ExportVersion": 6,
+      "SHA256": "448b616ae0c000787cb6db7ce6a4d92ca53a73e09f5c78a89f3d0fc879476b60",
+      "Bytes": 315866,
+      "AuraCount": 30,
+      "Instances": 323,
+      "File": "models/4588c7f693f27554_448b616ae0c00078.rbxmx"
+    },
+    "Sticky Fingers|": {
+      "Stand": "Sticky Fingers",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "f2a2515ea3dd653b0d4ab8eeb9dfbce6b9144a9c8b78a0d2f5a6aec1039a4a4b",
+      "Bytes": 266089,
+      "AuraCount": 30,
+      "Instances": 248,
+      "File": "models/abb9b2e0e776892d_f2a2515ea3dd653b.rbxmx"
+    },
+    "Stone Free|": {
+      "Stand": "Stone Free",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "6a54fc5941deb28bd672152894f3b6509509815751a9165b2358d887dde32d09",
+      "Bytes": 342107,
+      "AuraCount": 50,
+      "Instances": 332,
+      "File": "models/aa2f65410ba42551_6a54fc5941deb28b.rbxmx"
+    },
+    "Stone Free|Rock Unleashed": {
+      "Stand": "Stone Free",
+      "Skin": "Rock Unleashed",
+      "ExportVersion": 6,
+      "SHA256": "cb76711b0f98eff1311a358dd556f97955c6d364b6cb05df3ab0198f79a5a04b",
+      "Bytes": 333818,
+      "AuraCount": 50,
+      "Instances": 326,
+      "File": "models/dfca9fbb9b2cf7f4_cb76711b0f98eff1.rbxmx"
+    },
+    "The Hand|": {
+      "Stand": "The Hand",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "75250fc4f8759d98313b482d99fc0a92d8cf8c95fdbfd078d1c1b2e206546224",
+      "Bytes": 196829,
+      "AuraCount": 30,
+      "Instances": 236,
+      "File": "models/de086a3d6bd3037b_75250fc4f8759d98.rbxmx"
+    },
+    "The Hand|Female Hando": {
+      "Stand": "The Hand",
+      "Skin": "Female Hando",
+      "ExportVersion": 6,
+      "SHA256": "d6ebcdbc4c0c43b3690174e657d5131affe378c0608513d0188f1b5fce7adb54",
+      "Bytes": 255675,
+      "AuraCount": 30,
+      "Instances": 295,
+      "File": "models/fae82466c97eced8_d6ebcdbc4c0c43b3.rbxmx"
+    },
+    "The Hand|Thanos": {
+      "Stand": "The Hand",
+      "Skin": "Thanos",
+      "ExportVersion": 6,
+      "SHA256": "cbd13d2cc93fedf861e35e04384bd72020862c9b09240bbffe3a7f8215c35c02",
+      "Bytes": 245223,
+      "AuraCount": 10,
+      "Instances": 289,
+      "File": "models/3c62f047e3e378d4_cbd13d2cc93fedf8.rbxmx"
+    },
+    "The Hand|The Other Hand": {
+      "Stand": "The Hand",
+      "Skin": "The Other Hand",
+      "ExportVersion": 6,
+      "SHA256": "f6c185149a015be452f4fa3bd664302cd0906dfd2cadd24e0bad138e628d53dc",
+      "Bytes": 280226,
+      "AuraCount": 30,
+      "Instances": 281,
+      "File": "models/3b5e434e50eb39db_f6c185149a015be4.rbxmx"
+    },
+    "The World Alternate Universe|Cracked WORLD": {
+      "Stand": "The World Alternate Universe",
+      "Skin": "Cracked WORLD",
+      "ExportVersion": 6,
+      "SHA256": "b62ca258a65b69a057acf8bda75722d0e2712d605944647c1c7ea03a9e680afe",
+      "Bytes": 236138,
+      "AuraCount": 20,
+      "Instances": 292,
+      "File": "models/400048f0b9f8c2a5_b62ca258a65b69a0.rbxmx"
+    },
+    "The World Alternate Universe|TWAU Over Heaven": {
+      "Stand": "The World Alternate Universe",
+      "Skin": "TWAU Over Heaven",
+      "ExportVersion": 6,
+      "SHA256": "54cbb63309d08eaf14fb30af1fae2575d82c36594f2c01fb91481acf8c72d846",
+      "Bytes": 312994,
+      "AuraCount": 12,
+      "Instances": 325,
+      "File": "models/cbcbcabc450ce324_54cbb63309d08eaf.rbxmx"
+    },
+    "The World Over Heaven|": {
+      "Stand": "The World Over Heaven",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "70d6bad2816b9f0e168c7809c5c69cb15ac33e383e80dfe63465c53d7c339250",
+      "Bytes": 305296,
+      "AuraCount": 12,
+      "Instances": 362,
+      "File": "models/efd63fce4279f2f2_70d6bad2816b9f0e.rbxmx"
+    },
+    "The World Over Heaven|Retro The World Over Heaven": {
+      "Stand": "The World Over Heaven",
+      "Skin": "Retro The World Over Heaven",
+      "ExportVersion": 6,
+      "SHA256": "6d0101fbd6932506c30a42d0097943c5c5dfede1220bae4dc73955f256736f82",
+      "Bytes": 288698,
+      "AuraCount": 12,
+      "Instances": 311,
+      "File": "models/570b7423d1a930e4_6d0101fbd6932506.rbxmx"
+    },
+    "The World|": {
+      "Stand": "The World",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "d117c942786cf6db0ec2010bafe9dc47ac9cc2feaa8f996c37236534ffac30db",
+      "Bytes": 266329,
+      "AuraCount": 20,
+      "Instances": 288,
+      "File": "models/b34eebe0f6c9f3c8_d117c942786cf6db.rbxmx"
+    },
+    "The World|The Waifu": {
+      "Stand": "The World",
+      "Skin": "The Waifu",
+      "ExportVersion": 6,
+      "SHA256": "4774beb68e5cf0cbc57081b56884ec871d6cb5e939efcd531f333e06d7af3336",
+      "Bytes": 200324,
+      "AuraCount": 20,
+      "Instances": 189,
+      "File": "models/8e4cd0d9776c5118_4774beb68e5cf0cb.rbxmx"
+    },
+    "The World|The Waifu v2": {
+      "Stand": "The World",
+      "Skin": "The Waifu v2",
+      "ExportVersion": 6,
+      "SHA256": "e2879ea97e22ab5730e64fc37efb828d53c732bf4afd6d84081b640e1fa2564b",
+      "Bytes": 261236,
+      "AuraCount": 20,
+      "Instances": 284,
+      "File": "models/8c957ae2baedcc42_e2879ea97e22ab57.rbxmx"
+    },
+    "The World|The World 2": {
+      "Stand": "The World",
+      "Skin": "The World 2",
+      "ExportVersion": 6,
+      "SHA256": "fcff3beb1265c9b28009c75968a74903191a99bb0aeec10258a7ca0b581f97f1",
+      "Bytes": 270044,
+      "AuraCount": 21,
+      "Instances": 302,
+      "File": "models/c750346e8797bf61_fcff3beb1265c9b2.rbxmx"
+    },
+    "Tusk ACT 1|": {
+      "Stand": "Tusk ACT 1",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "d2613e261f5714f5d2b3d370e615c17ed65420c23004fc64149cf17fd4cda2ad",
+      "Bytes": 80356,
+      "AuraCount": 30,
+      "Instances": 78,
+      "File": "models/2ee0bf908d41fb56_d2613e261f5714f5.rbxmx"
+    },
+    "Tusk ACT 4|": {
+      "Stand": "Tusk ACT 4",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "040ea9b46b0cc7e29d53e6710c88b922c2de40d53ff556ee96541c54614ce06f",
+      "Bytes": 263413,
+      "AuraCount": 30,
+      "Instances": 296,
+      "File": "models/af921cab45e46279_040ea9b46b0cc7e2.rbxmx"
+    },
+    "Whitesnake|": {
+      "Stand": "Whitesnake",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "f133bf4b30de6350478016d4417089c3798961d243fc6ddad757ddd99fe7a72a",
+      "Bytes": 242093,
+      "AuraCount": 30,
+      "Instances": 278,
+      "File": "models/e2d3a47d8dd03fe2_f133bf4b30de6350.rbxmx"
     }
   }
 }
