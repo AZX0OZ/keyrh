@@ -324,6 +324,18 @@
       "CreatedAt": "2026-12-01T19:10:10.971Z",
       "File": "yba_skins_pending/2ee0bf908d41fb56ea5fdf4859402e5ad1ae68458a7fc96f11921653bdd8b35c/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The Hand|Female Hando": {
+      "Stand": "The Hand",
+      "Skin": "Female Hando",
+      "ExportVersion": 6,
+      "SHA256": "d6ebcdbc4c0c43b3690174e657d5131affe378c0608513d0188f1b5fce7adb54",
+      "Bytes": 255675,
+      "AuraCount": 30,
+      "Instances": 295,
+      "CreatedAt": "2026-12-01T19:10:14.405Z",
+      "File": "yba_skins_pending/fae82466c97eced82f8b90497aa2a1b8580b88e23dfad9ced26b95ebfc40e5cf/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
