@@ -540,6 +540,18 @@
       "CreatedAt": "2026-12-01T20:10:15.499Z",
       "File": "yba_skins_pending/d907c00226ba3b3b0f3ce36c7d777628ae5bb23c99bd170d31e07cb1119322c8/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Gold Experience|Dead Experience": {
+      "Stand": "Gold Experience",
+      "Skin": "Dead Experience",
+      "ExportVersion": 6,
+      "SHA256": "c782f3ed50e8a67d56fc527b3a3dd9881469f8dff5cc596097a427853370ecff",
+      "Bytes": 204325,
+      "AuraCount": 30,
+      "Instances": 237,
+      "CreatedAt": "2026-12-01T20:10:18.946Z",
+      "File": "yba_skins_pending/91b91df17faa0dc2a928129c384e870e30207a2a9747d09d7e60a874963e9f23/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
