@@ -360,6 +360,18 @@
       "CreatedAt": "2026-12-01T19:10:21.417Z",
       "File": "yba_skins_pending/ac58f80b51609521eb9fc7cd7570803c6d514e424c760943ba2ddba8dcdd8feb/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Mr. President|": {
+      "Stand": "Mr. President",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "7207a76311285f27c234b41a175398f468cb3b05cb0ff4ede0b9adcd302b93e1",
+      "Bytes": 27537,
+      "AuraCount": 4,
+      "Instances": 42,
+      "CreatedAt": "2026-12-01T19:10:24.772Z",
+      "File": "yba_skins_pending/f458c4e63652bcf3f64dd23e09311d8b0631398c1d2d9fd2c485eae5e603f47c/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
