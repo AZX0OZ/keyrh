@@ -72,6 +72,18 @@
       "CreatedAt": "2026-12-01T17:40:39.960Z",
       "File": "yba_skins_pending/9b75b9cb7c45aa291f965d5e0a31c3c0321d983b9c25ed2f3c65e5cab19e8b64/model.rbxmx",
       "Status": "pending_review"
+    },
+    "C-Moon|Devil Moon": {
+      "Stand": "C-Moon",
+      "Skin": "Devil Moon",
+      "ExportVersion": 6,
+      "SHA256": "cee6baa9afaeb8acb02f36fff056b7a01ec0545562394351ffe3a012dab3358d",
+      "Bytes": 250272,
+      "AuraCount": 30,
+      "Instances": 282,
+      "CreatedAt": "2026-12-01T17:42:00.092Z",
+      "File": "yba_skins_pending/b33719c840ad9b1b2285a4b5ea7e48bd0fba0b3b81f13f7e22be27b34513a4f8/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
