@@ -288,6 +288,18 @@
       "CreatedAt": "2026-12-01T19:10:00.357Z",
       "File": "yba_skins_pending/3b5e434e50eb39dbbe09f9806ce03aee5dfbd0bcc2023a59c3a39e262731abf0/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Scary Monsters|Reverse Monsters": {
+      "Stand": "Scary Monsters",
+      "Skin": "Reverse Monsters",
+      "ExportVersion": 6,
+      "SHA256": "ee9888f20356508d903666db76afed2892359cd625f24285433a545304384dff",
+      "Bytes": 420364,
+      "AuraCount": 55,
+      "Instances": 370,
+      "CreatedAt": "2026-12-01T19:10:03.909Z",
+      "File": "yba_skins_pending/bc78f52d6a15e41f8a1129fede8570f6a8be2d367265dee02bc685f1456818a4/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
