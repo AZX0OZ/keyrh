@@ -648,6 +648,18 @@
       "CreatedAt": "2026-12-01T20:10:47.111Z",
       "File": "yba_skins_pending/efd63fce4279f2f245b9b14026caf1a08846e9955a39980bd61624207710858b/model.rbxmx",
       "Status": "pending_review"
+    },
+    "King Crimson Requiem|": {
+      "Stand": "King Crimson Requiem",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "0e4a187f0f09f8c86b36e1ce6a9aed322c31d1539dbf0f9a7a72b6c82d42d7ce",
+      "Bytes": 235394,
+      "AuraCount": 23,
+      "Instances": 265,
+      "CreatedAt": "2026-12-01T20:10:50.571Z",
+      "File": "yba_skins_pending/13347845b851cbb7fe9a075f9dd3f3fea691ad6ec1e42fd3abe15bd303694b28/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
