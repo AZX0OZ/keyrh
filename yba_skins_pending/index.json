@@ -264,6 +264,18 @@
       "CreatedAt": "2026-12-01T19:09:53.028Z",
       "File": "yba_skins_pending/3eea1884bc049cfe5cb3df1babf8760913c77b8c25abc1d2e7150780d774da01/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Hierophant Green|Tentacle Purple": {
+      "Stand": "Hierophant Green",
+      "Skin": "Tentacle Purple",
+      "ExportVersion": 6,
+      "SHA256": "82bde183c071624122acbc4d9fe232323f538e1c082f00bc9fdcfab3315e42fd",
+      "Bytes": 274699,
+      "AuraCount": 20,
+      "Instances": 293,
+      "CreatedAt": "2026-12-01T19:09:56.683Z",
+      "File": "yba_skins_pending/6be6a87683a78840d1d393f889a157e73ed0a46717e73ae28151dcd2d93f2a28/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
