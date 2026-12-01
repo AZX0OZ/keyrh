@@ -444,6 +444,18 @@
       "CreatedAt": "2026-12-01T19:12:24.192Z",
       "File": "yba_skins_pending/b3c738bd1e73d2d7201bac595a0561521600e026a98d418b278a44f60e6bd445/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Gold Experience Requiem|Lord Boros": {
+      "Stand": "Gold Experience Requiem",
+      "Skin": "Lord Boros",
+      "ExportVersion": 6,
+      "SHA256": "068c5c8ed2d96ab91abec293762a1cc2aff095a6d8ef68cd0f4af06fbd40d2d9",
+      "Bytes": 278713,
+      "AuraCount": 31,
+      "Instances": 292,
+      "CreatedAt": "2026-12-01T19:13:14.694Z",
+      "File": "yba_skins_pending/9fd1017d0e1af9615bd8c87a086e907120e6ca96f0f4b58d62ec91108df878a9/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
