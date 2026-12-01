@@ -240,6 +240,18 @@
       "CreatedAt": "2026-12-01T18:06:43.256Z",
       "File": "yba_skins_pending/c750346e8797bf61bc0e79f607c3e9933983ae097033af3ade919e61b2df6873/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C|Triangle Guard": {
+      "Stand": "D4C",
+      "Skin": "Triangle Guard",
+      "ExportVersion": 6,
+      "SHA256": "7eb95906273f556cfcd6d8ffd9bc215956561558a71ce9e073fd081c116f6b5d",
+      "Bytes": 206552,
+      "AuraCount": 20,
+      "Instances": 255,
+      "CreatedAt": "2026-12-01T19:09:49.301Z",
+      "File": "yba_skins_pending/9334d2d1e48ea2387c910c6d222a523317c1feeaefc3a51224b12a332e44ba98/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
