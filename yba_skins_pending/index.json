@@ -384,6 +384,18 @@
       "CreatedAt": "2026-12-01T19:10:28.278Z",
       "File": "yba_skins_pending/400048f0b9f8c2a5111592ab93a6d2575660e47994191d5280c09706e0059554/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The Hand|": {
+      "Stand": "The Hand",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "75250fc4f8759d98313b482d99fc0a92d8cf8c95fdbfd078d1c1b2e206546224",
+      "Bytes": 196829,
+      "AuraCount": 30,
+      "Instances": 236,
+      "CreatedAt": "2026-12-01T19:10:31.782Z",
+      "File": "yba_skins_pending/de086a3d6bd3037b9f2533a5f59eccec120a255859ae9a39fe3333a35e476720/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
