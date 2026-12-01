@@ -252,6 +252,18 @@
       "CreatedAt": "2026-12-01T19:09:49.301Z",
       "File": "yba_skins_pending/9334d2d1e48ea2387c910c6d222a523317c1feeaefc3a51224b12a332e44ba98/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Aerosmith|": {
+      "Stand": "Aerosmith",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "b4230c211d394e1b8a0f7d1d52559e2693478a4da1ef808f3b7bf0d6f7c3eb05",
+      "Bytes": 106939,
+      "AuraCount": 20,
+      "Instances": 104,
+      "CreatedAt": "2026-12-01T19:09:53.028Z",
+      "File": "yba_skins_pending/3eea1884bc049cfe5cb3df1babf8760913c77b8c25abc1d2e7150780d774da01/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
