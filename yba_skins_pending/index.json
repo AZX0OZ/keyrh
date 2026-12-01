@@ -816,6 +816,18 @@
       "CreatedAt": "2026-12-01T21:11:07.867Z",
       "File": "yba_skins_pending/cf3b80472c1f4964f5a0129fef5ef84ef69c0a74591516857c29aa10122eb56a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chariot Requiem|The Control Devil": {
+      "Stand": "Chariot Requiem",
+      "Skin": "The Control Devil",
+      "ExportVersion": 6,
+      "SHA256": "0ef8ef6d6fceae20d27771c23fe0a555c970c08c69ad7b9da9f5135bb15b1107",
+      "Bytes": 176487,
+      "AuraCount": 13,
+      "Instances": 237,
+      "CreatedAt": "2026-12-01T21:11:11.424Z",
+      "File": "yba_skins_pending/05a38de46ea1a6412dc580a630ef2f3626a7fbda68ab16fe1d386b6ead4e5a9c/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
