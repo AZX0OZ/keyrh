@@ -528,6 +528,18 @@
       "CreatedAt": "2026-12-01T20:10:12.071Z",
       "File": "yba_skins_pending/90dcfedd48b7d4e8efac6f11128addf4185c1dff5585ec7de59a62925cceb632/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Red Hot Chili Pepper|Ice Cold Chili Pepper": {
+      "Stand": "Red Hot Chili Pepper",
+      "Skin": "Ice Cold Chili Pepper",
+      "ExportVersion": 6,
+      "SHA256": "dae5ae40a5b79c126f4020be6ef06925214f3c025e4831514d3bf607e57f4326",
+      "Bytes": 213029,
+      "AuraCount": 20,
+      "Instances": 248,
+      "CreatedAt": "2026-12-01T20:10:15.499Z",
+      "File": "yba_skins_pending/d907c00226ba3b3b0f3ce36c7d777628ae5bb23c99bd170d31e07cb1119322c8/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
