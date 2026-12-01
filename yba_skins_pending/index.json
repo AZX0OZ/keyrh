@@ -768,6 +768,18 @@
       "CreatedAt": "2026-12-01T21:10:53.088Z",
       "File": "yba_skins_pending/c1cbd55617a82541f3350019af4e7a8eaf59647bf822b36a35ea32bac49b09c7/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Sticky Fingers|Yuji Itadori": {
+      "Stand": "Sticky Fingers",
+      "Skin": "Yuji Itadori",
+      "ExportVersion": 6,
+      "SHA256": "41fb4424de5259eafb93ffff8c7c0ec1a76784eff56800b2e42b0af07ba311a3",
+      "Bytes": 214439,
+      "AuraCount": 20,
+      "Instances": 268,
+      "CreatedAt": "2026-12-01T21:10:56.689Z",
+      "File": "yba_skins_pending/d1572302cf661a62446bd561a6b3398dac1a8e85c3b3ebe5c41d7ad665e14d51/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
