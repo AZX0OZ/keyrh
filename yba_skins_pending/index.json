@@ -192,6 +192,18 @@
       "CreatedAt": "2026-12-01T23:28:40.529Z",
       "File": "yba_skins_pending/484d721adb6a9ef7e9c56a5897cdc23a2bf839a90778d23c0859e1f4b75c7bf3/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Magician's Red|Snow Golem": {
+      "Stand": "Magician's Red",
+      "Skin": "Snow Golem",
+      "ExportVersion": 6,
+      "SHA256": "1663b11c88ae2f3836a20709a8c968becb2ff299450de16a559d379982f97d93",
+      "Bytes": 897985,
+      "AuraCount": 20,
+      "Instances": 222,
+      "CreatedAt": "2026-12-01T23:55:53.887Z",
+      "File": "yba_skins_pending/2203ed71050b9e2834eb51cf37f46692dc8274107a0ff6c165e8e49f503a2a72/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
