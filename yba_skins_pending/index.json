@@ -156,6 +156,18 @@
       "CreatedAt": "2026-12-02T11:36:45.223Z",
       "File": "yba_skins_pending/c838b3b5a3415b5634aed8c3eb600ad2b2260a67eee8f3a64936ab5a8ab9b83c/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Hierophant Green|Mr. Tentacles": {
+      "Stand": "Hierophant Green",
+      "Skin": "Mr. Tentacles",
+      "ExportVersion": 6,
+      "SHA256": "774a859a957622f056882ba62ea2a9a0ea78b0d9b92ebe8749ea3f14893a6bd0",
+      "Bytes": 323341,
+      "AuraCount": 40,
+      "Instances": 347,
+      "CreatedAt": "2026-12-02T11:41:11.418Z",
+      "File": "yba_skins_pending/6c217c60df859b4687a64a323eda0453eba49bf6e859d66a91c71687ca4b7d19/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
