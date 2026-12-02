@@ -300,6 +300,18 @@
       "CreatedAt": "2026-12-02T06:34:13.550Z",
       "File": "yba_skins_pending/e7f09dd07ed505075f556eac4fb2e93350ccb446b0fafcb8f613b442645e3730/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The Hand|Undead Hand": {
+      "Stand": "The Hand",
+      "Skin": "Undead Hand",
+      "ExportVersion": 6,
+      "SHA256": "b1106ba97afae8803d1c4ca46a914c387271e84824811bf4c90ab85cf8f9f3b4",
+      "Bytes": 206325,
+      "AuraCount": 10,
+      "Instances": 243,
+      "CreatedAt": "2026-12-02T06:35:02.931Z",
+      "File": "yba_skins_pending/72c8bbacc2568f844d93afcaf2d3cf839b3249e9d1c2f073dd17d8a7b6fedd98/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
