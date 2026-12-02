@@ -288,6 +288,18 @@
       "CreatedAt": "2026-12-02T06:34:03.426Z",
       "File": "yba_skins_pending/d0e4099137d40686e5b8a9cd998fd78acb1596e957d567926ccf6e2c4a8ba94b/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Star Platinum: Stone Ocean": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Star Platinum: Stone Ocean",
+      "ExportVersion": 6,
+      "SHA256": "07b95c3a08fd393624afe67ec18682c75f48cf079a0022f8ee1ba4693d30c02d",
+      "Bytes": 353543,
+      "AuraCount": 35,
+      "Instances": 341,
+      "CreatedAt": "2026-12-02T06:34:13.550Z",
+      "File": "yba_skins_pending/e7f09dd07ed505075f556eac4fb2e93350ccb446b0fafcb8f613b442645e3730/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
