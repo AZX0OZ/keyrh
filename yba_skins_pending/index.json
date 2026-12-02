@@ -240,6 +240,18 @@
       "CreatedAt": "2026-12-02T11:53:06.569Z",
       "File": "yba_skins_pending/a235d388a857125222dd68fcec95f07eb2bad5a4335406cb25d125568f747716/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The World|Sumo World": {
+      "Stand": "The World",
+      "Skin": "Sumo World",
+      "ExportVersion": 6,
+      "SHA256": "f8edd66a174cbef0f8123f3ff69e7b57ad65eecf02487d52f79624f68a9aa3e6",
+      "Bytes": 326777,
+      "AuraCount": 20,
+      "Instances": 410,
+      "CreatedAt": "2026-12-02T12:07:21.708Z",
+      "File": "yba_skins_pending/79a26e1c1b8548dd07e72eed8d6df2cc7db8a58fb2f318e2cad917724b51aef3/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
