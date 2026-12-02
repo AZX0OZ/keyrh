@@ -204,6 +204,18 @@
       "CreatedAt": "2026-12-02T11:42:19.337Z",
       "File": "yba_skins_pending/a88f2eb190977d5c19257d2e7906839fa33bc81724c37de498a5f4e3069d5b9d/model.rbxmx",
       "Status": "pending_review"
+    },
+    "King Crimson Requiem|Vexus Crimson": {
+      "Stand": "King Crimson Requiem",
+      "Skin": "Vexus Crimson",
+      "ExportVersion": 6,
+      "SHA256": "bb5be06331ab5400df7363ae3c5612b77cf6daa2de89229286216e500050d0b1",
+      "Bytes": 365219,
+      "AuraCount": 40,
+      "Instances": 305,
+      "CreatedAt": "2026-12-02T11:49:24.707Z",
+      "File": "yba_skins_pending/695cedec026dab043891ea12d5415f416adb1c9696a602a84d5af5956945a540/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
