@@ -336,6 +336,18 @@
       "CreatedAt": "2026-12-02T06:37:19.772Z",
       "File": "yba_skins_pending/631d4a9df1606dc2797a8a5a6734b4ee0fc4c89dbc0cd99b17ed262787cb4e60/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Weather Report|Weather Reporter": {
+      "Stand": "Weather Report",
+      "Skin": "Weather Reporter",
+      "ExportVersion": 6,
+      "SHA256": "97fc682be53b64f2f6bb544bc490b3d69d3e496c73bb37b602255ca897dc3a6d",
+      "Bytes": 199575,
+      "AuraCount": 20,
+      "Instances": 256,
+      "CreatedAt": "2026-12-02T06:38:37.554Z",
+      "File": "yba_skins_pending/3101346aa652c4f6ec11f00943bfddd45aec3d186e524a54824324663933fc80/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
