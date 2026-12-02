@@ -48,6 +48,18 @@
       "CreatedAt": "2026-12-02T11:17:34.271Z",
       "File": "yba_skins_pending/900efccb63b873cfe6640ba2d7a7b6bcd37189ecd9fdbb948e239b42d17d59ca/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Whitesnake|Snake of Christmas Past": {
+      "Stand": "Whitesnake",
+      "Skin": "Snake of Christmas Past",
+      "ExportVersion": 6,
+      "SHA256": "b1caca49fda4cafbf45b59503716016a773670b32d9a50617424ca1904fd0e01",
+      "Bytes": 215516,
+      "AuraCount": 30,
+      "Instances": 246,
+      "CreatedAt": "2026-12-02T11:17:44.044Z",
+      "File": "yba_skins_pending/7ec9583a8be9c0f24ebaeee88360cac0a7a7a1553949ba574f050a806f890f25/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
