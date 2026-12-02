@@ -96,6 +96,18 @@
       "CreatedAt": "2026-12-02T11:23:28.825Z",
       "File": "yba_skins_pending/7da9ec000ede5d4608a6ac37d3596db570c243ecf99fd00d0aee92070cb36d54/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Stone Free|Pumpkin Patch": {
+      "Stand": "Stone Free",
+      "Skin": "Pumpkin Patch",
+      "ExportVersion": 6,
+      "SHA256": "95684064a421c563b81364a5246e422731def08530bbb3df3a572f6c9e3081d9",
+      "Bytes": 299549,
+      "AuraCount": 50,
+      "Instances": 298,
+      "CreatedAt": "2026-12-02T11:26:01.891Z",
+      "File": "yba_skins_pending/1b4355b4ad4a01f94d959fc53799c4ed1f6888c83fbc9393e2d431f683a82175/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
