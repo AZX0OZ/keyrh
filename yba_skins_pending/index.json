@@ -624,6 +624,18 @@
       "CreatedAt": "2026-12-02T18:57:13.738Z",
       "File": "yba_skins_pending/5feced6fa6ecdf2610db0e0a4ef4a2227ee9297da8ae873ea1d5789cdb5a28fb/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Magician's Red|Sorcerer's Red": {
+      "Stand": "Magician's Red",
+      "Skin": "Sorcerer's Red",
+      "ExportVersion": 6,
+      "SHA256": "7bd336429ff1d8c0a0ed5238ff80ce2d8841ac316dadabb4f42b005807ad106f",
+      "Bytes": 310516,
+      "AuraCount": 20,
+      "Instances": 320,
+      "CreatedAt": "2026-12-02T19:13:40.027Z",
+      "File": "yba_skins_pending/168b714dd6b938a07a8b4eec7348f02989bcd496f58c9b174567d5996ce75873/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
