@@ -516,6 +516,18 @@
       "CreatedAt": "2026-12-02T07:56:35.975Z",
       "File": "yba_skins_pending/8c23f66dd3d3b1f78d056a040371be22c8236ced4a3da3eb5400deb155edb7a7/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Purple Haze|Virus Vessel": {
+      "Stand": "Purple Haze",
+      "Skin": "Virus Vessel",
+      "ExportVersion": 6,
+      "SHA256": "5fd03c20c1d661a09daa0c750831f61a81ddef06523d3bb940bfb4e5ac517a6c",
+      "Bytes": 200018,
+      "AuraCount": 20,
+      "Instances": 231,
+      "CreatedAt": "2026-12-02T08:03:07.977Z",
+      "File": "yba_skins_pending/898e6c60f62cef6beec1781f5b1b0b44f55dd178d537cc84ea090eea66eb4ed8/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
