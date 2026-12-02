@@ -744,6 +744,18 @@
       "CreatedAt": "2026-12-02T09:16:41.312Z",
       "File": "yba_skins_pending/1c78aafcfc4ab5db34eb503c1648c76d45884858ab56097896d6d6f4b4ff2ff6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond|Crazy Idol": {
+      "Stand": "Crazy Diamond",
+      "Skin": "Crazy Idol",
+      "ExportVersion": 6,
+      "SHA256": "cfafca4769ec0640d59c4a92fed0c85449668fabf2c1f5f69a628a1f506626b2",
+      "Bytes": 270262,
+      "AuraCount": 30,
+      "Instances": 281,
+      "CreatedAt": "2026-12-02T09:18:09.575Z",
+      "File": "yba_skins_pending/ea805f7642a965297be7e68dfe27d36501669c95a93ff6d1a490616f0b1c33d9/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
