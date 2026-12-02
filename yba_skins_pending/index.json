@@ -600,6 +600,18 @@
       "CreatedAt": "2026-12-02T08:25:23.652Z",
       "File": "yba_skins_pending/40a8f4050b4d4f826c0c245ffa10cd2a5de5b8707c2d6984ad205fbf7743fec3/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Cream|Vanilla Ice Cream": {
+      "Stand": "Cream",
+      "Skin": "Vanilla Ice Cream",
+      "ExportVersion": 6,
+      "SHA256": "caa219954464db6f43a2aba5cf4c362dc9a89a50c6a64b76c8b02dad529ffe80",
+      "Bytes": 266739,
+      "AuraCount": 20,
+      "Instances": 298,
+      "CreatedAt": "2026-12-02T08:28:47.026Z",
+      "File": "yba_skins_pending/97b2a13c4b117a121ef7a9c2d8573de5d2ae4af884990ea1f128a1108f3c3365/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
