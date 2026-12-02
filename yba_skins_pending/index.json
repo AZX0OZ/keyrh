@@ -444,6 +444,18 @@
       "CreatedAt": "2026-12-02T07:20:51.009Z",
       "File": "yba_skins_pending/471c6b517a79883338a2ec0f925602660e74c857cca95811b4fe5d9c1e704973/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen|Killer Reveal": {
+      "Stand": "Killer Queen",
+      "Skin": "Killer Reveal",
+      "ExportVersion": 6,
+      "SHA256": "f293c2fefa2c818906c01de5394d540f28f09ae0f339b639b873dae2d75e3af3",
+      "Bytes": 253244,
+      "AuraCount": 30,
+      "Instances": 217,
+      "CreatedAt": "2026-12-02T07:24:24.199Z",
+      "File": "yba_skins_pending/3a94bd48814ff18f0202e2099b284a2e1008a3cbe0100b64ee943c15a734bc07/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
