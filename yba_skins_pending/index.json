@@ -300,6 +300,18 @@
       "CreatedAt": "2026-12-02T12:49:26.523Z",
       "File": "yba_skins_pending/861d34e273158bf99be6e6e4efb2781b4b85747539ccd9c2cca0b767be45b5f1/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C|Hidden Leaf Hero": {
+      "Stand": "D4C",
+      "Skin": "Hidden Leaf Hero",
+      "ExportVersion": 6,
+      "SHA256": "693cc5515ca6e01aef3554ed3d518d2ade63283a661f216e402f582a98ef719d",
+      "Bytes": 270402,
+      "AuraCount": 40,
+      "Instances": 296,
+      "CreatedAt": "2026-12-02T13:18:59.663Z",
+      "File": "yba_skins_pending/bdaa0a87c57aaa6a13cfe21c0f74376b9f0c0089da343eb02a091b852ef68890/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
