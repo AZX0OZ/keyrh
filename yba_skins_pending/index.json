@@ -660,6 +660,18 @@
       "CreatedAt": "2026-12-02T08:36:56.641Z",
       "File": "yba_skins_pending/2da3e52a7b3ee0d161937030e0a1e8b2ec222f7beadd2803abf175311ccdbe7a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Sticky Fingers|Toy Sticky Fingers": {
+      "Stand": "Sticky Fingers",
+      "Skin": "Toy Sticky Fingers",
+      "ExportVersion": 6,
+      "SHA256": "679252450be388902be048e942d76fd09f0eba43026f6fc2d82f0cf4736b09db",
+      "Bytes": 266200,
+      "AuraCount": 20,
+      "Instances": 247,
+      "CreatedAt": "2026-12-02T08:39:53.256Z",
+      "File": "yba_skins_pending/fc199b7bd94348017caf6a40955f5516fd269c83b52f606319b0d96b83985c7b/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
