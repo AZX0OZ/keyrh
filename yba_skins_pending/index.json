@@ -264,6 +264,18 @@
       "CreatedAt": "2026-12-02T02:29:57.051Z",
       "File": "yba_skins_pending/72e45715484257ee4a8ce0cf29ade996b6996a9fd2b41c931bdd2453040eb387/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Scary Monsters|Scary Monsters: The World Alternate Universe": {
+      "Stand": "Scary Monsters",
+      "Skin": "Scary Monsters: The World Alternate Universe",
+      "ExportVersion": 6,
+      "SHA256": "24b3727da8bd38ccad1e934eb921bb2cc6125d472e503acaa922e5a9806c76a2",
+      "Bytes": 408896,
+      "AuraCount": 55,
+      "Instances": 306,
+      "CreatedAt": "2026-12-02T05:43:43.767Z",
+      "File": "yba_skins_pending/79e48cb4d562099734ea9de87f473be2dd0aa4be5b7de4d4aac715a0dca176cd/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
