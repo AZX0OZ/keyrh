@@ -900,6 +900,18 @@
       "CreatedAt": "2026-12-02T10:09:51.920Z",
       "File": "yba_skins_pending/4e46ca38680edc85700a5237f33c35b24851ec1937e3455906d6b1aaa0a254ba/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Whitesnake|Deimos Snake": {
+      "Stand": "Whitesnake",
+      "Skin": "Deimos Snake",
+      "ExportVersion": 6,
+      "SHA256": "1e830b76c6d1ba1fb3171d3b4d07d6dfccacc9bcf58817158d2bace7e6b72dc0",
+      "Bytes": 284489,
+      "AuraCount": 30,
+      "Instances": 300,
+      "CreatedAt": "2026-12-02T10:38:46.118Z",
+      "File": "yba_skins_pending/154cc12f0dbf58e623c0d6fa28db4002aeb704989b0ac996b2807e6baf94ac2b/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
