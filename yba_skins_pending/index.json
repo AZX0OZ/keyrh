@@ -324,6 +324,18 @@
       "CreatedAt": "2026-12-02T06:35:14.409Z",
       "File": "yba_skins_pending/2e569c580b7cbc5b2d9edffb1a2fa2cbd9f58b22571ccb5f0dc55da02fdfb590/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond Requiem|Mecha Diamond": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Mecha Diamond",
+      "ExportVersion": 6,
+      "SHA256": "28ce6f8d183dd8afd9afab181f00047c8e8800b3e71cd2edbddbc22d51c7306c",
+      "Bytes": 463881,
+      "AuraCount": 40,
+      "Instances": 424,
+      "CreatedAt": "2026-12-02T06:37:19.772Z",
+      "File": "yba_skins_pending/631d4a9df1606dc2797a8a5a6734b4ee0fc4c89dbc0cd99b17ed262787cb4e60/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
