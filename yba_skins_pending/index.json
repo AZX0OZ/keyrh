@@ -252,6 +252,18 @@
       "CreatedAt": "2026-12-02T02:29:42.763Z",
       "File": "yba_skins_pending/facf8c0d8fa146fa642cc6a3d8c4035d5110bf37bd87eca7a25c314a5374e1d3/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chili Pepper Alternate Universe|Misaka Mikoto": {
+      "Stand": "Chili Pepper Alternate Universe",
+      "Skin": "Misaka Mikoto",
+      "ExportVersion": 6,
+      "SHA256": "63f21c59a41925931ff9906faf7f73cb5d4dc49ef623e7516149b3900847ce86",
+      "Bytes": 231368,
+      "AuraCount": 40,
+      "Instances": 273,
+      "CreatedAt": "2026-12-02T02:29:57.051Z",
+      "File": "yba_skins_pending/72e45715484257ee4a8ce0cf29ade996b6996a9fd2b41c931bdd2453040eb387/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
