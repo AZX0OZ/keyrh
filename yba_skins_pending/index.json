@@ -648,6 +648,18 @@
       "CreatedAt": "2026-12-02T08:35:42.150Z",
       "File": "yba_skins_pending/5095a4c772ac026e0747a0bd08fe876e91c2cbf4fcb60f37498b4a58b551833c/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen|Deimos Queen": {
+      "Stand": "Killer Queen",
+      "Skin": "Deimos Queen",
+      "ExportVersion": 6,
+      "SHA256": "69d643ee57b56c81b61aae798ce87182020f3a008336b2ee6daa7cd3a968b95f",
+      "Bytes": 299898,
+      "AuraCount": 30,
+      "Instances": 313,
+      "CreatedAt": "2026-12-02T08:36:56.641Z",
+      "File": "yba_skins_pending/2da3e52a7b3ee0d161937030e0a1e8b2ec222f7beadd2803abf175311ccdbe7a/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
