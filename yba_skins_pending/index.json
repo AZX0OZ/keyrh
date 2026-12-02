@@ -936,6 +936,18 @@
       "CreatedAt": "2026-12-02T10:51:15.441Z",
       "File": "yba_skins_pending/316cb5e17df02d3529782b7f18a0514ab002ac5b0254ff371409e57417cbba0b/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The World|Festive World": {
+      "Stand": "The World",
+      "Skin": "Festive World",
+      "ExportVersion": 6,
+      "SHA256": "588886267c32d3a071d61410452d1783e27df9213dd97427c61888a08ed4a39f",
+      "Bytes": 217012,
+      "AuraCount": 20,
+      "Instances": 253,
+      "CreatedAt": "2026-12-02T10:57:44.967Z",
+      "File": "yba_skins_pending/7a4d0d63882601e441fd3fb4e85bb8138b8de461c86f431b67afb6332d23b1d0/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
