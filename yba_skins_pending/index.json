@@ -204,6 +204,18 @@
       "CreatedAt": "2026-12-01T23:55:53.887Z",
       "File": "yba_skins_pending/2203ed71050b9e2834eb51cf37f46692dc8274107a0ff6c165e8e49f503a2a72/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chariot Requiem|": {
+      "Stand": "Chariot Requiem",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "972b5a42e7589c261757a4686b805fb6a53096f885b66d6984ef5d11872b68a7",
+      "Bytes": 1244323,
+      "AuraCount": 30,
+      "Instances": 305,
+      "CreatedAt": "2026-12-02T00:43:31.879Z",
+      "File": "yba_skins_pending/95eacf16b657d217b91c92aa65aff7f2b40c9a06d8580ec4d7aafc289eee6650/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
