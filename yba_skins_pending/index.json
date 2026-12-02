@@ -408,6 +408,18 @@
       "CreatedAt": "2026-12-02T15:08:23.459Z",
       "File": "yba_skins_pending/f9c06d1084b9f7632bc7e4c6fa6409f25dea1563d834b4778dc1c0256b04e68e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Weather Report|Nether Report": {
+      "Stand": "Weather Report",
+      "Skin": "Nether Report",
+      "ExportVersion": 6,
+      "SHA256": "bcc506ecb112a6ef85e09470e6e4d3e2e387b9a2091a7d5e198bba11119862d3",
+      "Bytes": 212820,
+      "AuraCount": 20,
+      "Instances": 258,
+      "CreatedAt": "2026-12-02T15:08:27.317Z",
+      "File": "yba_skins_pending/208ae6bffce8f2f57ce341d7ac2f27af2ec7ff201859301cd6d343f7922ba9de/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
