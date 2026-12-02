@@ -576,6 +576,18 @@
       "CreatedAt": "2026-12-02T18:25:13.115Z",
       "File": "yba_skins_pending/620bf15c8ab4a0add93d528ecc052d9625fba2f65e27482dfbc2929b126cbde3/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond Requiem|Shining Ruby": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Shining Ruby",
+      "ExportVersion": 6,
+      "SHA256": "e15ef3a216b009408c083b9862f484264d415171ab7f6a227dad3b4b2ee2d653",
+      "Bytes": 232148,
+      "AuraCount": 41,
+      "Instances": 207,
+      "CreatedAt": "2026-12-02T18:29:02.331Z",
+      "File": "yba_skins_pending/ce4feec9447861ffe152bca8202bcd4885d440bb123bbdada751b26a1f4c429a/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
