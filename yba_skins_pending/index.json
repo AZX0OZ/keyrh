@@ -888,6 +888,18 @@
       "CreatedAt": "2026-12-02T09:57:52.101Z",
       "File": "yba_skins_pending/eed3f4fe0d952bc241bfa0132a3aafad48adbf67a7c4f12cea0dd53ae17b0b33/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chili Pepper Alternate Universe|": {
+      "Stand": "Chili Pepper Alternate Universe",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "85594bc6e93e970704f95808454b6a8b3224639b2d00c947f04ceaecaa873c6f",
+      "Bytes": 293548,
+      "AuraCount": 10,
+      "Instances": 316,
+      "CreatedAt": "2026-12-02T10:09:51.920Z",
+      "File": "yba_skins_pending/4e46ca38680edc85700a5237f33c35b24851ec1937e3455906d6b1aaa0a254ba/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
