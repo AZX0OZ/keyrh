@@ -828,6 +828,18 @@
       "CreatedAt": "2026-12-02T09:47:08.438Z",
       "File": "yba_skins_pending/a0aa11cea0f09d4cafd10089f5b8a9e7d263a38bee66ad0644cf20964cbc3fca/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Purple Haze|Crimson Mist": {
+      "Stand": "Purple Haze",
+      "Skin": "Crimson Mist",
+      "ExportVersion": 6,
+      "SHA256": "9891df140db20b7d194290d0fa8384bbbeb983dff553fd9e5424343befb94ec6",
+      "Bytes": 237528,
+      "AuraCount": 20,
+      "Instances": 262,
+      "CreatedAt": "2026-12-02T09:48:59.103Z",
+      "File": "yba_skins_pending/67791173f3e473fed4e5f60c1239b7080677edabb9db5d60d3a8936b860584f0/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
