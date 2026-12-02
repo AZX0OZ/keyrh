@@ -360,6 +360,18 @@
       "CreatedAt": "2026-12-02T13:44:14.017Z",
       "File": "yba_skins_pending/c54bd413fd230d99e1d49146d5943e9f542a8a8efa6e87bd9b13043229644fb8/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen: Bites the Dust|Megumin": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "Megumin",
+      "ExportVersion": 6,
+      "SHA256": "5361711444ab51649bcfd8d357ae37574739ddb7bacc53d55deb1d70b821724e",
+      "Bytes": 243104,
+      "AuraCount": 30,
+      "Instances": 234,
+      "CreatedAt": "2026-12-02T14:21:41.369Z",
+      "File": "yba_skins_pending/0b21bcf987421c6de63aa3c39ba03e956b2966694c5b214ccdf5c15856ce3a09/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
