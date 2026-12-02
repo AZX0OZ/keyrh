@@ -780,6 +780,18 @@
       "CreatedAt": "2026-12-02T09:31:45.693Z",
       "File": "yba_skins_pending/7e6507853d9c00eab38fdb78ce053089ce09abbfa587e09c575c79590f0a0969/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Anubis|Sasageyo": {
+      "Stand": "Anubis",
+      "Skin": "Sasageyo",
+      "ExportVersion": 6,
+      "SHA256": "149569fd5e47cec0c22770e04c3a5b109ac17640070571ac88bd9380b7ee2e40",
+      "Bytes": 52884,
+      "AuraCount": 3,
+      "Instances": 73,
+      "CreatedAt": "2026-12-02T09:33:25.019Z",
+      "File": "yba_skins_pending/0d5465f71654d43f9bfc82be9d1bf95188c498a7a8ed438fba265a5ea1d45bba/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
