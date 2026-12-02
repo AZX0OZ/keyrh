@@ -852,6 +852,18 @@
       "CreatedAt": "2026-12-02T09:52:56.964Z",
       "File": "yba_skins_pending/f9fd851745cdd082863b7736a6c391b77d8129c5d4cf21ce07e8e92f14573c41/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C Love Train|Hidden Leaf Hero": {
+      "Stand": "D4C Love Train",
+      "Skin": "Hidden Leaf Hero",
+      "ExportVersion": 6,
+      "SHA256": "be9a4bc0c9ecb515e3c684aa4e41a26e235cba48735d826667b2ca6cf08c0c4b",
+      "Bytes": 266716,
+      "AuraCount": 40,
+      "Instances": 295,
+      "CreatedAt": "2026-12-02T09:53:05.350Z",
+      "File": "yba_skins_pending/316429c765be6c992727cdf8ac9f90b95f4ccfca8f52085607892421ad22339a/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
