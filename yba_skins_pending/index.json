@@ -684,6 +684,18 @@
       "CreatedAt": "2026-12-02T20:14:59.825Z",
       "File": "yba_skins_pending/07f1236f3fbb9519707e11e56674fb4e72cd64d8b377d1617e4c9655f051fa05/model.rbxmx",
       "Status": "pending_review"
+    },
+    "King Crimson Requiem|Scarlet Queen": {
+      "Stand": "King Crimson Requiem",
+      "Skin": "Scarlet Queen",
+      "ExportVersion": 6,
+      "SHA256": "57df5d1f34b1e9015942d36c7b363fca381d703e7d6bf32d74c2f824576be424",
+      "Bytes": 256818,
+      "AuraCount": 23,
+      "Instances": 267,
+      "CreatedAt": "2026-12-02T20:21:02.560Z",
+      "File": "yba_skins_pending/bbae720c83b1697ddbb13184505056cf5532cf7036725c8acf73b612e6eeeade/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
