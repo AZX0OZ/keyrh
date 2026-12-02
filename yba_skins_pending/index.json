@@ -588,6 +588,18 @@
       "CreatedAt": "2026-12-02T18:29:02.331Z",
       "File": "yba_skins_pending/ce4feec9447861ffe152bca8202bcd4885d440bb123bbdada751b26a1f4c429a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C Love Train|Devil4C": {
+      "Stand": "D4C Love Train",
+      "Skin": "Devil4C",
+      "ExportVersion": 6,
+      "SHA256": "8c55f2dc04406be14f9f4b42393ddfa2029faffdd0e6ac517d600c8c0b193a36",
+      "Bytes": 242765,
+      "AuraCount": 20,
+      "Instances": 265,
+      "CreatedAt": "2026-12-02T18:29:09.217Z",
+      "File": "yba_skins_pending/1cdfcf73ddfe69ac79c6205900305e0632a1c5eb6e17a85eebc5e2397df5b5a3/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
