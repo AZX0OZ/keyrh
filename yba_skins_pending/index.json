@@ -528,6 +528,18 @@
       "CreatedAt": "2026-12-02T17:57:44.936Z",
       "File": "yba_skins_pending/e64ea795d68008e5d03bc4f47dbe2a9aa6db420a7b13a91ffe0d229be17fc452/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond Requiem|Elizabeth Liones": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Elizabeth Liones",
+      "ExportVersion": 6,
+      "SHA256": "20724c838bc7843aede04c1ba3e3777c03c8f2142eb5fef64a4fb9eed928cbde",
+      "Bytes": 260753,
+      "AuraCount": 30,
+      "Instances": 269,
+      "CreatedAt": "2026-12-02T17:58:37.559Z",
+      "File": "yba_skins_pending/aeaedc75720e92f5a08a474db4d216793ab5af915df873d35d5dd00ebb6e3f8c/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
