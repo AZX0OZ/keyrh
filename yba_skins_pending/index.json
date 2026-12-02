@@ -636,6 +636,18 @@
       "CreatedAt": "2026-12-02T19:13:40.027Z",
       "File": "yba_skins_pending/168b714dd6b938a07a8b4eec7348f02989bcd496f58c9b174567d5996ce75873/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Silver Chariot|Asuna": {
+      "Stand": "Silver Chariot",
+      "Skin": "Asuna",
+      "ExportVersion": 6,
+      "SHA256": "2040a949cbff966c57df4887fc2bd1d49043a0d593eff4d0ce18076661834baa",
+      "Bytes": 201985,
+      "AuraCount": 30,
+      "Instances": 183,
+      "CreatedAt": "2026-12-02T19:47:22.032Z",
+      "File": "yba_skins_pending/ecaf8f70de1deef3238c3308ceaeaf92fcb2327358acbbc6886be63b7e6513b8/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
