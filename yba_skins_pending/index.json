@@ -804,6 +804,18 @@
       "CreatedAt": "2026-12-02T09:33:29.148Z",
       "File": "yba_skins_pending/63fb55bf3df2acd4c0352d738116ee4dd33f0d068ced62c5c36cbf7f4082e152/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Gold Experience Requiem|Dead Experience": {
+      "Stand": "Gold Experience Requiem",
+      "Skin": "Dead Experience",
+      "ExportVersion": 6,
+      "SHA256": "55d1536568c3a5318ba221de8d2be8c69a3b429e5d98bcadd56003fd4258261e",
+      "Bytes": 204949,
+      "AuraCount": 31,
+      "Instances": 236,
+      "CreatedAt": "2026-12-02T09:44:36.051Z",
+      "File": "yba_skins_pending/ef14dee937a95347e88e3d2dc1dc9ca13e8600cc8d7eb80294e523cfbbdb71ec/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
