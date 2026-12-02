@@ -660,6 +660,18 @@
       "CreatedAt": "2026-12-02T20:00:30.810Z",
       "File": "yba_skins_pending/b64dc950c780466145ce041c2b249427de59049c3f65319949475c40ae2bc544/model.rbxmx",
       "Status": "pending_review"
+    },
+    "C-Moon|Deimos Snake": {
+      "Stand": "C-Moon",
+      "Skin": "Deimos Snake",
+      "ExportVersion": 6,
+      "SHA256": "f19cfa17d68fc7bcefa3ef72c983c79a1c8480e47cb13a65bf86c742381eb519",
+      "Bytes": 285128,
+      "AuraCount": 30,
+      "Instances": 300,
+      "CreatedAt": "2026-12-02T20:02:30.705Z",
+      "File": "yba_skins_pending/07dde7c341a0dfc5a714c377df68ee133e7af41fc5717c68e63894a00946b8ac/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
