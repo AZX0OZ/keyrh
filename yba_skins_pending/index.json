@@ -420,6 +420,18 @@
       "CreatedAt": "2026-12-02T07:19:29.604Z",
       "File": "yba_skins_pending/2a6857b88e6c2054b446129de56658ee4c2941bbeb99e18e6613668dc7d52912/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen: Bites the Dust|": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "dc8ccaf687b87bebb7f9e77c7147079d2c38a787c3454b135dc3a7c6d4d01e1f",
+      "Bytes": 230374,
+      "AuraCount": 30,
+      "Instances": 258,
+      "CreatedAt": "2026-12-02T07:19:38.472Z",
+      "File": "yba_skins_pending/2a1375c70bb0956c0506c301c87d1493911403ff4ef45956aba896bbd617632f/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
