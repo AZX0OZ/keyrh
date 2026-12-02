@@ -36,6 +36,18 @@
       "CreatedAt": "2026-12-02T11:14:47.368Z",
       "File": "yba_skins_pending/fa93dea413e69d7a5611e70655f5019fa43af7cec90711c8239ca28e4d69c007/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Silver Chariot|OVA Silver Chariot": {
+      "Stand": "Silver Chariot",
+      "Skin": "OVA Silver Chariot",
+      "ExportVersion": 6,
+      "SHA256": "84cb17b7593d351e47da00645e7499f176ea9bdbc2abbb40e05da8e1f475058e",
+      "Bytes": 202962,
+      "AuraCount": 30,
+      "Instances": 201,
+      "CreatedAt": "2026-12-02T11:17:34.271Z",
+      "File": "yba_skins_pending/900efccb63b873cfe6640ba2d7a7b6bcd37189ecd9fdbb948e239b42d17d59ca/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
