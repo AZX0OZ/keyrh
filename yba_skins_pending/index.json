@@ -396,6 +396,18 @@
       "CreatedAt": "2026-12-02T07:04:06.202Z",
       "File": "yba_skins_pending/28d2cf69d52d428b75991d23c1d3c46a655fa594c920b7ced93e48878c62f9c6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C|Devil4C": {
+      "Stand": "D4C",
+      "Skin": "Devil4C",
+      "ExportVersion": 6,
+      "SHA256": "db005ecc9d62aa24fd001768660e464d19a254a89c904cf73441db0562ee9501",
+      "Bytes": 243507,
+      "AuraCount": 20,
+      "Instances": 266,
+      "CreatedAt": "2026-12-02T07:09:30.273Z",
+      "File": "yba_skins_pending/79450198e4ae3428fb375ddecde4452776f2b646a6d427928638f313694d11a7/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
