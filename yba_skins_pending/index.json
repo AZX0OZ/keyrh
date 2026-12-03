@@ -24,6 +24,18 @@
       "CreatedAt": "2026-12-03T15:45:43.252Z",
       "File": "yba_skins_pending/9de9f983d1365adacd328b9ca7fa876dc56b51b4f188d3bf7a828c4c7cb457f6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Magician's Red|Ace": {
+      "Stand": "Magician's Red",
+      "Skin": "Ace",
+      "ExportVersion": 6,
+      "SHA256": "9ae508457f6ec09c41ffa1579a511c40b138d5ecb36968323330b91b3c78483d",
+      "Bytes": 241422,
+      "AuraCount": 20,
+      "Instances": 282,
+      "CreatedAt": "2026-12-03T16:05:08.020Z",
+      "File": "yba_skins_pending/4c10010b70949511f6cb3586e0ab74ba4752a8d09067163676ba6f71699493e5/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
