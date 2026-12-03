@@ -12,6 +12,18 @@
       "CreatedAt": "2026-12-02T22:17:36.617Z",
       "File": "yba_skins_pending/cfe424fc52df91afcb94777f779b2f6f8fd6f7b7d0a879cae7b44b63219ca32b/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Weather Report|Weathersnake": {
+      "Stand": "Weather Report",
+      "Skin": "Weathersnake",
+      "ExportVersion": 6,
+      "SHA256": "be0d9792723de33c0625d7e2af6af2fc1e5ed87f84207b5038240a959a3eff4d",
+      "Bytes": 238125,
+      "AuraCount": 30,
+      "Instances": 282,
+      "CreatedAt": "2026-12-03T00:44:30.032Z",
+      "File": "yba_skins_pending/6f17db21c8c181c9beecbe6c15877a6c30c86d46e4b2d2a43113222e859fa523/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
