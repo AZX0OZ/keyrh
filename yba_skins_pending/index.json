@@ -108,6 +108,18 @@
       "CreatedAt": "2026-12-03T03:58:34.720Z",
       "File": "yba_skins_pending/827a2d26c1055bdc9075534c0e716fc610a29173eb80275f2404c856e6860887/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen: Bites the Dust|Deimos Queen": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "Deimos Queen",
+      "ExportVersion": 6,
+      "SHA256": "7c0f07362df7ba10ac75612b638979ce1f118ebe4959e02ed52ec457793c1c6c",
+      "Bytes": 353952,
+      "AuraCount": 30,
+      "Instances": 312,
+      "CreatedAt": "2026-12-03T03:58:39.925Z",
+      "File": "yba_skins_pending/414853d60550ea9dfd8f5646afef9184749e88c82fc5b0a30929b9adc7384dc6/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
