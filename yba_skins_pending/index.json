@@ -96,6 +96,18 @@
       "CreatedAt": "2026-12-03T03:43:30.884Z",
       "File": "yba_skins_pending/cb1e3cf2d47888e15de326c49608be87547c22ee18942a843bf26858e176ecc8/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Killer Queen: Bites the Dust|Charged Creeper Queen": {
+      "Stand": "Killer Queen: Bites the Dust",
+      "Skin": "Charged Creeper Queen",
+      "ExportVersion": 6,
+      "SHA256": "c5116747019f0bca6646dede838b35df38e000502cbd138a7dfbd0becfe4d0aa",
+      "Bytes": 355496,
+      "AuraCount": 30,
+      "Instances": 320,
+      "CreatedAt": "2026-12-03T03:58:34.720Z",
+      "File": "yba_skins_pending/827a2d26c1055bdc9075534c0e716fc610a29173eb80275f2404c856e6860887/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
