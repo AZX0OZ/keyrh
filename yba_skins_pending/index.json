@@ -180,6 +180,18 @@
       "CreatedAt": "2026-12-03T04:52:49.824Z",
       "File": "yba_skins_pending/28da779a64cd8c2b5e7e01d0376e81c93159a8311aeee8716c13ebcaf4d5acf6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Made in Heaven|Made in Pibble": {
+      "Stand": "Made in Heaven",
+      "Skin": "Made in Pibble",
+      "ExportVersion": 6,
+      "SHA256": "112d206b0391ef9d8468f27628ca70597d023335ae1e23b4262385939c26e36c",
+      "Bytes": 251073,
+      "AuraCount": 31,
+      "Instances": 228,
+      "CreatedAt": "2026-12-03T05:04:17.365Z",
+      "File": "yba_skins_pending/09f6acba07ba84874b10d349e7a5db0248bd60373c466020371551f35200ad78/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
