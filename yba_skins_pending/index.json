@@ -156,6 +156,18 @@
       "CreatedAt": "2026-12-03T04:45:48.213Z",
       "File": "yba_skins_pending/9a03737b72a0a2437742c603201319a1971277e5b670636ee40029d8ad80617a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Soft & Wet|Spunch Bop": {
+      "Stand": "Soft & Wet",
+      "Skin": "Spunch Bop",
+      "ExportVersion": 6,
+      "SHA256": "616e6c96a1791188f467ee124c0c93d6be03ef9504456360d96e629820913295",
+      "Bytes": 235296,
+      "AuraCount": 60,
+      "Instances": 247,
+      "CreatedAt": "2026-12-03T04:48:28.443Z",
+      "File": "yba_skins_pending/1e4afd9eb25696d0ab4a054f843934e17d562478f8df84f33f59ba9798631a0e/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
