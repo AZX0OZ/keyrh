@@ -216,6 +216,18 @@
       "CreatedAt": "2026-12-03T05:17:11.154Z",
       "File": "yba_skins_pending/0b3145bd2c3fddf5e903fbb70efcaf9aa74d85d06018874903855680efa3bb91/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond Requiem|Jade Peace": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Jade Peace",
+      "ExportVersion": 6,
+      "SHA256": "2205e6adfcb5c9fc2b452818024699b99139162c82cf8c70f3b1c2dcfb45723b",
+      "Bytes": 356971,
+      "AuraCount": 40,
+      "Instances": 337,
+      "CreatedAt": "2026-12-03T05:24:11.956Z",
+      "File": "yba_skins_pending/30084cac8f309fbc37996f0c1006d64c1e08bbbcaa4cf9971e6342f5b06bef57/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
