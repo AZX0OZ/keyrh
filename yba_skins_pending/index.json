@@ -60,6 +60,18 @@
       "CreatedAt": "2026-12-03T02:50:08.980Z",
       "File": "yba_skins_pending/bf8c95aeb7e85f2fbd399270133c8d41662d48f361e7e1db7e86227a08d6cc3a/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Crazy Diamond Requiem|Crazy Idol": {
+      "Stand": "Crazy Diamond Requiem",
+      "Skin": "Crazy Idol",
+      "ExportVersion": 6,
+      "SHA256": "33110eaf2c82f2d720985c2e4d52247b8c55b7fba1d599eea67b1670bd4067a7",
+      "Bytes": 392864,
+      "AuraCount": 70,
+      "Instances": 311,
+      "CreatedAt": "2026-12-03T02:58:28.515Z",
+      "File": "yba_skins_pending/06481599e304ec27d98ff6d09993ed0fad047ab7fcf73c8cd93ea44791a83050/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
