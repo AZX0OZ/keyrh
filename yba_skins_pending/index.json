@@ -168,6 +168,18 @@
       "CreatedAt": "2026-12-03T04:48:28.443Z",
       "File": "yba_skins_pending/1e4afd9eb25696d0ab4a054f843934e17d562478f8df84f33f59ba9798631a0e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Magician's Red|Pyro": {
+      "Stand": "Magician's Red",
+      "Skin": "Pyro",
+      "ExportVersion": 6,
+      "SHA256": "1662a7a72388e309b16a63696e7c92152d63f68a778a35c6b3e70ea048976994",
+      "Bytes": 236666,
+      "AuraCount": 20,
+      "Instances": 278,
+      "CreatedAt": "2026-12-03T04:52:49.824Z",
+      "File": "yba_skins_pending/28da779a64cd8c2b5e7e01d0376e81c93159a8311aeee8716c13ebcaf4d5acf6/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
