@@ -120,6 +120,18 @@
       "CreatedAt": "2026-12-03T03:58:39.925Z",
       "File": "yba_skins_pending/414853d60550ea9dfd8f5646afef9184749e88c82fc5b0a30929b9adc7384dc6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "King Crimson|Manga Crimson": {
+      "Stand": "King Crimson",
+      "Skin": "Manga Crimson",
+      "ExportVersion": 6,
+      "SHA256": "1a7eb15124fd481a4872183fe1b34fae7b3a4c656ad82ed5c532e6d8315478a8",
+      "Bytes": 348248,
+      "AuraCount": 41,
+      "Instances": 292,
+      "CreatedAt": "2026-12-03T03:58:45.059Z",
+      "File": "yba_skins_pending/d715661ceffcd984fdc6b726e53f68a0671ef5f2a4ca2302be841f8b09dc6793/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
