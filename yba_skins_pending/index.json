@@ -252,6 +252,18 @@
       "CreatedAt": "2026-12-03T06:00:17.990Z",
       "File": "yba_skins_pending/5a95dcba48034fc225c336d06b8f8f77b936c56f948262268d92a5187c9d623d/model.rbxmx",
       "Status": "pending_review"
+    },
+    "D4C Love Train|Triangle Guard": {
+      "Stand": "D4C Love Train",
+      "Skin": "Triangle Guard",
+      "ExportVersion": 6,
+      "SHA256": "5f53034b2106cbb28440189cef109607f35f794fbcb3123eada36bebd22dfc53",
+      "Bytes": 251610,
+      "AuraCount": 20,
+      "Instances": 254,
+      "CreatedAt": "2026-12-03T07:00:49.073Z",
+      "File": "yba_skins_pending/7788bdf64989feb56ed2a3339ca178c96fd473c215e4ae995cb1b95a40d4deba/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
