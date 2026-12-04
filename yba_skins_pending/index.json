@@ -72,6 +72,18 @@
       "CreatedAt": "2026-12-04T05:24:50.526Z",
       "File": "yba_skins_pending/a4199d5e0268a381d3b9b60294cbe4ce6c34921c7280f123f04937a7595f0ba6/model.rbxmx",
       "Status": "pending_review"
+    },
+    "C-Moon|Moon of Christmas Present": {
+      "Stand": "C-Moon",
+      "Skin": "Moon of Christmas Present",
+      "ExportVersion": 6,
+      "SHA256": "f0b49e982b15ccd5ce743754e030e22ee773e6862b4a57f7223c5dd161a2912c",
+      "Bytes": 220939,
+      "AuraCount": 30,
+      "Instances": 248,
+      "CreatedAt": "2026-12-04T06:50:16.383Z",
+      "File": "yba_skins_pending/66861405abd9e1ac0a480e3e3227c4ea0fc9baa184dfac60f1977f308b82e8a1/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
