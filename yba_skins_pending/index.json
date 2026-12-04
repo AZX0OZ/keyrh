@@ -156,6 +156,18 @@
       "CreatedAt": "2026-12-04T13:17:42.047Z",
       "File": "yba_skins_pending/98706178c088d1b35c294a0113fc2279d29e0444e0590ef51e7b608a8255b099/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chili Pepper Alternate Universe|Actually Red Hot Chili Pepper": {
+      "Stand": "Chili Pepper Alternate Universe",
+      "Skin": "Actually Red Hot Chili Pepper",
+      "ExportVersion": 6,
+      "SHA256": "1cee4943088cc365060d930be240775714db11d7864f2cf78bef0ae71f4c61f7",
+      "Bytes": 326422,
+      "AuraCount": 40,
+      "Instances": 326,
+      "CreatedAt": "2026-12-04T17:17:04.581Z",
+      "File": "yba_skins_pending/1095a7e3c487049904cdc0f1b0fcd2bb32e170f4d72f34acb3c51af38d5f86f2/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
