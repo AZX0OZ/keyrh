@@ -84,6 +84,18 @@
       "CreatedAt": "2026-12-04T06:50:16.383Z",
       "File": "yba_skins_pending/66861405abd9e1ac0a480e3e3227c4ea0fc9baa184dfac60f1977f308b82e8a1/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Aerosmith|Aerosleigh": {
+      "Stand": "Aerosmith",
+      "Skin": "Aerosleigh",
+      "ExportVersion": 6,
+      "SHA256": "2e911dec764eaeeb9c79333a7a03ebf46b7b9172ee05e1e3dfd3c330a09a96a9",
+      "Bytes": 95724,
+      "AuraCount": 20,
+      "Instances": 91,
+      "CreatedAt": "2026-12-04T07:46:10.677Z",
+      "File": "yba_skins_pending/e02149d48c277b6202d456296f73746b186d173ca48196031a9fe9ac1db632ef/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
