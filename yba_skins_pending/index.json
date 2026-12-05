@@ -216,6 +216,18 @@
       "CreatedAt": "2026-12-05T08:32:01.694Z",
       "File": "yba_skins_pending/04b7db40bb2afe70df40c90fa22c5309fd149d4ef2b565004c1353a4bde31ed1/model.rbxmx",
       "Status": "pending_review"
+    },
+    "C-Moon|The Grinch": {
+      "Stand": "C-Moon",
+      "Skin": "The Grinch",
+      "ExportVersion": 6,
+      "SHA256": "fae22af76d86674cf519dcc33bae006c4e9153564a099fbad440f36ec02c8ead",
+      "Bytes": 180207,
+      "AuraCount": 20,
+      "Instances": 236,
+      "CreatedAt": "2026-12-05T15:08:11.381Z",
+      "File": "yba_skins_pending/e5ec27d29d54af42a50349914969f12cb8846284acb66ec39ae81e6fdf4223cb/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
