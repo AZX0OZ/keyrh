@@ -228,6 +228,18 @@
       "CreatedAt": "2026-12-05T15:08:11.381Z",
       "File": "yba_skins_pending/e5ec27d29d54af42a50349914969f12cb8846284acb66ec39ae81e6fdf4223cb/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Hierophant Green|Hierophant Frost": {
+      "Stand": "Hierophant Green",
+      "Skin": "Hierophant Frost",
+      "ExportVersion": 6,
+      "SHA256": "ed59a5a51a0d78fe4748982d2e7b1ceecd969f82bddc66737c1f9e082e011c21",
+      "Bytes": 195188,
+      "AuraCount": 20,
+      "Instances": 235,
+      "CreatedAt": "2026-12-05T21:01:23.012Z",
+      "File": "yba_skins_pending/7b0b28da5fb11f5a2d395d68721fc0579345449d99878c87ce49d8cb753f5a07/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
