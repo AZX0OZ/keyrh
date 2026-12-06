@@ -252,6 +252,18 @@
       "CreatedAt": "2026-12-05T21:04:03.293Z",
       "File": "yba_skins_pending/f119b768c38ff0054044b4cb9429d7fd0b1e2ea54d4d2b62dd0889359bd1ff23/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Chili Pepper Alternate Universe|Devil Pepper": {
+      "Stand": "Chili Pepper Alternate Universe",
+      "Skin": "Devil Pepper",
+      "ExportVersion": 6,
+      "SHA256": "59a000e7d929b41b273126aabea5e951c56c74940480549d64b476f91af22f2c",
+      "Bytes": 276366,
+      "AuraCount": 10,
+      "Instances": 283,
+      "CreatedAt": "2026-12-06T00:06:09.529Z",
+      "File": "yba_skins_pending/0dc1fa08575a77a9d7dd4e6d1583b794c9e3c549e107962f250dc82a09aa1f03/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
