@@ -36,6 +36,18 @@
       "CreatedAt": "2026-12-09T14:40:43.786Z",
       "File": "yba_skins_pending/f1409f6d6ae0faec770094499d3dc8a440f463c69314baa1c78a32af1a4c9a75/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Tusk ACT 2|": {
+      "Stand": "Tusk ACT 2",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "52e72b4276f8934e544ade0f48f8c2d9d96407404be7e66e6df5446637ce95f6",
+      "Bytes": 190382,
+      "AuraCount": 30,
+      "Instances": 168,
+      "CreatedAt": "2026-12-10T22:36:38.122Z",
+      "File": "yba_skins_pending/ac2bc384e81ab5625079999bed53674bbabeaf02bdd65be31ad38d564de335d3/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
