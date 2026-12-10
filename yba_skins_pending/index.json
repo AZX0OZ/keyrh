@@ -48,6 +48,18 @@
       "CreatedAt": "2026-12-10T22:36:38.122Z",
       "File": "yba_skins_pending/ac2bc384e81ab5625079999bed53674bbabeaf02bdd65be31ad38d564de335d3/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Action-Figure Platinum": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Action-Figure Platinum",
+      "ExportVersion": 6,
+      "SHA256": "3c20818e40cbf938f3a884184d4e5f841b374cb66615e848e2d70c8ef4006e50",
+      "Bytes": 285704,
+      "AuraCount": 20,
+      "Instances": 264,
+      "CreatedAt": "2026-12-10T22:59:49.265Z",
+      "File": "yba_skins_pending/e5b9e4e4eb595da526461a916930ccb3fb78393503bff8c405825b2b0a90348c/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
