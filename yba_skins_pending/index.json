@@ -120,6 +120,18 @@
       "CreatedAt": "2026-12-11T03:10:35.514Z",
       "File": "yba_skins_pending/510705cf9775c9b3082eb63af17f0f11378684149b08bc7d8a48f258e29305e1/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|Helsing's Crossbow": {
+      "Stand": "Six Pistols",
+      "Skin": "Helsing's Crossbow",
+      "ExportVersion": 6,
+      "SHA256": "21feaac34789dcdc9377f78c4b45e8dc3392d3a8d5f390b5de4c5d3d020d5621",
+      "Bytes": 39771,
+      "AuraCount": 4,
+      "Instances": 59,
+      "CreatedAt": "2026-12-11T04:06:51.379Z",
+      "File": "yba_skins_pending/19052e875e92a867c4885676ae143c7a5e01ad1dadf2fa891d264ece2d126e7b/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
