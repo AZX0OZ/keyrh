@@ -324,6 +324,18 @@
       "CreatedAt": "2026-12-11T15:50:12.295Z",
       "File": "yba_skins_pending/95aac06d6297e6e5671a7a26612f5b533ee813474392fb13e50e7a581de04d6e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|Nerf Jolt": {
+      "Stand": "Six Pistols",
+      "Skin": "Nerf Jolt",
+      "ExportVersion": 6,
+      "SHA256": "4de7643ad0f6edca707a0d131e9cf2c58df0fd7fc6b3750f00100e003e3ff995",
+      "Bytes": 32298,
+      "AuraCount": 4,
+      "Instances": 48,
+      "CreatedAt": "2026-12-11T16:24:32.912Z",
+      "File": "yba_skins_pending/db3b8de08839e9a351d4ec63a3db6fcb6bb2d19d8fd638368d70fdb5ff4b9e6f/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
