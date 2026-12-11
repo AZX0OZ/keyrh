@@ -168,6 +168,18 @@
       "CreatedAt": "2026-12-11T04:36:31.219Z",
       "File": "yba_skins_pending/d448cc80e82c8cb5c989eb7f28c37f4536c855bcabcd7bf0c63053fed4c5dfdb/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum|Sumo Platinum": {
+      "Stand": "Star Platinum",
+      "Skin": "Sumo Platinum",
+      "ExportVersion": 6,
+      "SHA256": "0766105a7a780a62fa1260b2839cd900f7d0df836558cff1ec8c40df8dd4b5cf",
+      "Bytes": 332714,
+      "AuraCount": 20,
+      "Instances": 336,
+      "CreatedAt": "2026-12-11T05:16:36.576Z",
+      "File": "yba_skins_pending/d5b2dcedeb14e2d13b30359d61f9b444c564274877e96f2fdabacee4e413642c/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
