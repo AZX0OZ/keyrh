@@ -108,6 +108,18 @@
       "CreatedAt": "2026-12-11T03:10:04.120Z",
       "File": "yba_skins_pending/ecd74cddc1f10ac5c8a564f38880dfcbce98aa957d50fdf3c06a2e55e68709f1/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|OVA Emperor": {
+      "Stand": "Six Pistols",
+      "Skin": "OVA Emperor",
+      "ExportVersion": 6,
+      "SHA256": "3a5dce232d43dd854bb6c637d00270ba4c2bf98ede1d0c704162e3f484342974",
+      "Bytes": 25232,
+      "AuraCount": 4,
+      "Instances": 42,
+      "CreatedAt": "2026-12-11T03:10:35.514Z",
+      "File": "yba_skins_pending/510705cf9775c9b3082eb63af17f0f11378684149b08bc7d8a48f258e29305e1/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
