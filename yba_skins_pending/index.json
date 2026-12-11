@@ -204,6 +204,18 @@
       "CreatedAt": "2026-12-11T05:31:50.454Z",
       "File": "yba_skins_pending/02f65549a28a5b27e3e6f2eb8984e4eee9a9c4d9fbacca326aea611ddc5dca21/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Sumo Platinum": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Sumo Platinum",
+      "ExportVersion": 6,
+      "SHA256": "1933382d972df0f7921ac21fcc6b99aae1df81c29981e53d201a935205db5491",
+      "Bytes": 327780,
+      "AuraCount": 30,
+      "Instances": 334,
+      "CreatedAt": "2026-12-11T05:56:11.844Z",
+      "File": "yba_skins_pending/7e83cd2eb35abe109a59c4cb7c17e0e05fdfcee53d0edddb27dc54f13c6fe1ef/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
