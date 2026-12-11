@@ -132,6 +132,18 @@
       "CreatedAt": "2026-12-11T04:06:51.379Z",
       "File": "yba_skins_pending/19052e875e92a867c4885676ae143c7a5e01ad1dadf2fa891d264ece2d126e7b/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Beach Boy|": {
+      "Stand": "Beach Boy",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "4be2cb415101eefb72801d8515298113c16da0e732c919c550eee22ec43c76b4",
+      "Bytes": 30980,
+      "AuraCount": 2,
+      "Instances": 50,
+      "CreatedAt": "2026-12-11T04:08:03.638Z",
+      "File": "yba_skins_pending/73832fcaea71a45bbdc5f34322729f3142fb9b4b1fe274e731433a828592544d/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
