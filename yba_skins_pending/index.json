@@ -336,6 +336,18 @@
       "CreatedAt": "2026-12-11T16:24:32.912Z",
       "File": "yba_skins_pending/db3b8de08839e9a351d4ec63a3db6fcb6bb2d19d8fd638368d70fdb5ff4b9e6f/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Beach Boy|Gummy Worm": {
+      "Stand": "Beach Boy",
+      "Skin": "Gummy Worm",
+      "ExportVersion": 6,
+      "SHA256": "c64662a3c152970be969bd516c54858b548a46af2b5c9a8935c5979f6b36f20d",
+      "Bytes": 39450,
+      "AuraCount": 2,
+      "Instances": 54,
+      "CreatedAt": "2026-12-11T23:53:50.754Z",
+      "File": "yba_skins_pending/b6ee2271bb25bfea6fc8496ea2f168851677a0b341a860d351654d283ce05d07/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
