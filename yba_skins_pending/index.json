@@ -96,6 +96,18 @@
       "CreatedAt": "2026-12-11T03:08:27.890Z",
       "File": "yba_skins_pending/d3df9381d5999063abf713726ab6cfc4b9420f478c43c423d0ca1b0125fbf2b2/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|": {
+      "Stand": "Six Pistols",
+      "Skin": "",
+      "ExportVersion": 6,
+      "SHA256": "0c77248c687fd50bb59038186795947fc1a9827ffac3738f0a853602d880d12b",
+      "Bytes": 32570,
+      "AuraCount": 4,
+      "Instances": 52,
+      "CreatedAt": "2026-12-11T03:10:04.120Z",
+      "File": "yba_skins_pending/ecd74cddc1f10ac5c8a564f38880dfcbce98aa957d50fdf3c06a2e55e68709f1/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
