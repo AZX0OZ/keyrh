@@ -192,6 +192,18 @@
       "CreatedAt": "2026-12-11T05:18:24.703Z",
       "File": "yba_skins_pending/1cc0bc9fd46b7c48ccdd93aa9e3e0da93e36daeb8cf7c895a1f1e0d1dd002610/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Pilgrim Platinum": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Pilgrim Platinum",
+      "ExportVersion": 6,
+      "SHA256": "55fb62423bd01ac8e0aa6b595f738b3809e3c2ab1e0910f9e2b27000c855de56",
+      "Bytes": 1050764,
+      "AuraCount": 20,
+      "Instances": 260,
+      "CreatedAt": "2026-12-11T05:31:50.454Z",
+      "File": "yba_skins_pending/02f65549a28a5b27e3e6f2eb8984e4eee9a9c4d9fbacca326aea611ddc5dca21/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
