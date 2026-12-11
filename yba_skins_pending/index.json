@@ -240,6 +240,18 @@
       "CreatedAt": "2026-12-11T09:22:10.531Z",
       "File": "yba_skins_pending/10f4864212568be7db2df23e15b91f1be8350234af1dc1fbde875f3f6a97165e/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|Glock-18": {
+      "Stand": "Six Pistols",
+      "Skin": "Glock-18",
+      "ExportVersion": 6,
+      "SHA256": "c937fc62de39059b59826b3bcdfd750aa3df99aad387c9541cd4951ee3a933ef",
+      "Bytes": 34400,
+      "AuraCount": 4,
+      "Instances": 47,
+      "CreatedAt": "2026-12-11T09:23:08.567Z",
+      "File": "yba_skins_pending/f33333632208ca23679e1abee864775e38be14d996cb1eb5b4fbebc886eea855/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
