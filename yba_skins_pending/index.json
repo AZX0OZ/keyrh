@@ -396,6 +396,18 @@
       "CreatedAt": "2026-12-12T05:09:35.645Z",
       "File": "yba_skins_pending/6ab2d8c76929e9a5d8b5112db4864e5ee8aacc3bcdda0b5ac465f0a8c28a830f/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Baseball Platinum": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Baseball Platinum",
+      "ExportVersion": 6,
+      "SHA256": "fb2e9e04375f86b9576ce7e086e4cc13536a1dc70ef5c206cc3dd7bf33b74471",
+      "Bytes": 290645,
+      "AuraCount": 30,
+      "Instances": 260,
+      "CreatedAt": "2026-12-12T05:46:17.589Z",
+      "File": "yba_skins_pending/b4f0cc7bce1ba70adb76c67d6ff6e4e0756b374e51f463efd51f4a6d33723938/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
