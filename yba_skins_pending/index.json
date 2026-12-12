@@ -408,6 +408,18 @@
       "CreatedAt": "2026-12-12T05:46:17.589Z",
       "File": "yba_skins_pending/b4f0cc7bce1ba70adb76c67d6ff6e4e0756b374e51f463efd51f4a6d33723938/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum: The World|Charmy Green": {
+      "Stand": "Star Platinum: The World",
+      "Skin": "Charmy Green",
+      "ExportVersion": 6,
+      "SHA256": "a3090e88a8ca8fbc5d7c073b726c512b40295833ad7689f574454f2a03cd51f3",
+      "Bytes": 309026,
+      "AuraCount": 20,
+      "Instances": 278,
+      "CreatedAt": "2026-12-12T08:06:18.440Z",
+      "File": "yba_skins_pending/1e4dbdf196d0f08b7d4385c3a64a4cc405c04b6d79487e73bb6054b719bb18db/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
