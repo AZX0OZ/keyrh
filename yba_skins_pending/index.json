@@ -384,6 +384,18 @@
       "CreatedAt": "2026-12-12T05:03:56.313Z",
       "File": "yba_skins_pending/5f668db0d6c610daae434df07f73c59c6c0528665266fd164452742062b503b7/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Star Platinum|Gold Platinum": {
+      "Stand": "Star Platinum",
+      "Skin": "Gold Platinum",
+      "ExportVersion": 6,
+      "SHA256": "1ffd22e6efb39114619ab7b15df56fd4bbb857d16ba099bf1d2e968f5dbbd1e4",
+      "Bytes": 280749,
+      "AuraCount": 20,
+      "Instances": 262,
+      "CreatedAt": "2026-12-12T05:09:35.645Z",
+      "File": "yba_skins_pending/6ab2d8c76929e9a5d8b5112db4864e5ee8aacc3bcdda0b5ac465f0a8c28a830f/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
