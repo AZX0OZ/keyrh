@@ -420,6 +420,18 @@
       "CreatedAt": "2026-12-12T08:06:18.440Z",
       "File": "yba_skins_pending/1e4dbdf196d0f08b7d4385c3a64a4cc405c04b6d79487e73bb6054b719bb18db/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Beach Boy|Tākoizu Dragon": {
+      "Stand": "Beach Boy",
+      "Skin": "Tākoizu Dragon",
+      "ExportVersion": 6,
+      "SHA256": "f51334ab06401170aaa5e2fed38ed8b73a6cf6e5d9b7450fd99ecd1fdb09c893",
+      "Bytes": 39988,
+      "AuraCount": 2,
+      "Instances": 56,
+      "CreatedAt": "2026-12-12T13:54:29.268Z",
+      "File": "yba_skins_pending/24ac5e20c62788bf953454896963aeadf73cf1d66b09eaef9867f330aa3a1790/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
