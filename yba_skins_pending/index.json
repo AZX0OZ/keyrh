@@ -372,6 +372,18 @@
       "CreatedAt": "2026-12-12T01:55:47.115Z",
       "File": "yba_skins_pending/98e3ca63f5e63ca58380812669837b1d02239837a86385b7831c5b48119ce1bb/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The World|Shadow The World": {
+      "Stand": "The World",
+      "Skin": "Shadow The World",
+      "ExportVersion": 6,
+      "SHA256": "9e8e0bd0650c220c8e0f6efc223514e805c3f918556ce626d5841010598cab4c",
+      "Bytes": 608411,
+      "AuraCount": 20,
+      "Instances": 579,
+      "CreatedAt": "2026-12-12T05:03:56.313Z",
+      "File": "yba_skins_pending/5f668db0d6c610daae434df07f73c59c6c0528665266fd164452742062b503b7/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
