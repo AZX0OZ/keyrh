@@ -36,6 +36,18 @@
       "CreatedAt": "2026-12-13T20:25:04.153Z",
       "File": "yba_skins_pending/71de7e4ff9ced146a2810a000c185acfe6064211679c0de40ce820bf9aab4429/model.rbxmx",
       "Status": "pending_review"
+    },
+    "The World Over Heaven|Regal Aurora": {
+      "Stand": "The World Over Heaven",
+      "Skin": "Regal Aurora",
+      "ExportVersion": 6,
+      "SHA256": "7b935b551bbf56e6b4fe0882f437c3af0c20df5344b0fad7df8f7e2e34848479",
+      "Bytes": 408909,
+      "AuraCount": 62,
+      "Instances": 404,
+      "CreatedAt": "2026-12-13T20:45:49.512Z",
+      "File": "yba_skins_pending/71eeb9d6f4a793f1dd4577710d3c5ab8ea21f15ec69247f2a889691003548177/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
