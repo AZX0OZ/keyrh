@@ -4320,6 +4320,54 @@
       "File": "models/9cdcb930fbdad3b5_dd317fa91d0c51b7.rbxmx",
       "VisibleParts": 7,
       "CollectedAt": "2026-12-13T14:36:31.723Z"
+    },
+    "Chili Pepper Alternate Universe|Ice Cold Chili Pepper": {
+      "Stand": "Chili Pepper Alternate Universe",
+      "Skin": "Ice Cold Chili Pepper",
+      "ExportVersion": 6,
+      "AuraCount": 20,
+      "Instances": 249,
+      "SHA256": "c620d79b362ea73be65dfc224bc66970a82683bbfc0c068e4c53ecfe3c80678c",
+      "Bytes": 1015714,
+      "File": "models/154da7e0e6e0c8b6_c620d79b362ea73b.rbxmx",
+      "VisibleParts": 28,
+      "CollectedAt": "2026-12-13T17:44:22.310Z"
+    },
+    "Gold Experience|Pine Experience": {
+      "Stand": "Gold Experience",
+      "Skin": "Pine Experience",
+      "ExportVersion": 6,
+      "AuraCount": 30,
+      "Instances": 305,
+      "SHA256": "93a8df1a984da391125767a9f39143ee4916e46ae1fa3a02fb7a1a195133f2d1",
+      "Bytes": 261206,
+      "File": "models/6610355bc48329e2_93a8df1a984da391.rbxmx",
+      "VisibleParts": 22,
+      "CollectedAt": "2026-12-13T19:24:18.053Z"
+    },
+    "Gold Experience Requiem|Pine Experience": {
+      "Stand": "Gold Experience Requiem",
+      "Skin": "Pine Experience",
+      "ExportVersion": 6,
+      "AuraCount": 31,
+      "Instances": 305,
+      "SHA256": "2e504044b3090eedb35582da3948d7b2bda22fdb543cd750f9355de9f3f2d754",
+      "Bytes": 262297,
+      "File": "models/71de7e4ff9ced146_2e504044b3090eed.rbxmx",
+      "VisibleParts": 22,
+      "CollectedAt": "2026-12-13T20:25:04.153Z"
+    },
+    "The World Over Heaven|Regal Aurora": {
+      "Stand": "The World Over Heaven",
+      "Skin": "Regal Aurora",
+      "ExportVersion": 6,
+      "AuraCount": 62,
+      "Instances": 404,
+      "SHA256": "7b935b551bbf56e6b4fe0882f437c3af0c20df5344b0fad7df8f7e2e34848479",
+      "Bytes": 408909,
+      "File": "models/71eeb9d6f4a793f1_7b935b551bbf56e6.rbxmx",
+      "VisibleParts": 29,
+      "CollectedAt": "2026-12-13T20:45:49.512Z"
     }
   }
 }
