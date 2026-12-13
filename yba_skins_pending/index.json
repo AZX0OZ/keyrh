@@ -432,6 +432,18 @@
       "CreatedAt": "2026-12-12T13:54:29.268Z",
       "File": "yba_skins_pending/24ac5e20c62788bf953454896963aeadf73cf1d66b09eaef9867f330aa3a1790/model.rbxmx",
       "Status": "pending_review"
+    },
+    "Six Pistols|Glock-18 | Fade": {
+      "Stand": "Six Pistols",
+      "Skin": "Glock-18 | Fade",
+      "ExportVersion": 6,
+      "SHA256": "545db1c4e59b07227c94d682f45609f8f4db487ca8b9e0c3b2073c113383d0e5",
+      "Bytes": 41615,
+      "AuraCount": 4,
+      "Instances": 60,
+      "CreatedAt": "2026-12-13T11:46:24.003Z",
+      "File": "yba_skins_pending/5b617c4727f0d9c9549a2315bf07debc8c21095d80510f9e68fdb107be1f2901/model.rbxmx",
+      "Status": "pending_review"
     }
   }
 }
