@@ -1,4 +1,17 @@
 {
   "Version": 1,
-  "Entries": {}
+  "Entries": {
+    "Made in Heaven|The Grinch": {
+      "Stand": "Made in Heaven",
+      "Skin": "The Grinch",
+      "ExportVersion": 6,
+      "SHA256": "d40a75e01977e1809d58966bfd7ebdc491b42c1c5378459fa82c6ba2d3455706",
+      "Bytes": 198355,
+      "AuraCount": 30,
+      "Instances": 247,
+      "CreatedAt": "2026-12-14T20:49:21.282Z",
+      "File": "yba_skins_pending/3a5430a1ac0d5e10110846ffad27678fd9ecfcf966549af95c5304bc44c7d599/model.rbxmx",
+      "Status": "pending_review"
+    }
+  }
 }
