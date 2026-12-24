@@ -1,18 +1,1 @@
--- RAILhub Official Loader (Luarmor v4)
--- Supported games: Your Bizarre Adventure (Free & Paid), Army RP, Murder Mystery 2
--- Discord: https://discord.gg/67UTqK8su5
-pcall(function()
-    if not game:IsLoaded() then game.Loaded:Wait() end
-end)
-local urls = {
-    'https://api.luarmor.net/files/v4/loaders/3f62d7aaa8a84c46cfa17d7f4ca7eb07.lua',
-    'https://api.luarmor.net/files/v3/loaders/3f62d7aaa8a84c46cfa17d7f4ca7eb07.lua',
-}
-for _, u in ipairs(urls) do
-    local ok, res = pcall(function() return game:HttpGet(u) end)
-    if ok and type(res) == 'string' and #res > 100 and not res:find('<html', 1, true) then
-        local fn = loadstring(res)
-        if fn then fn(); return end
-    end
-end
-warn('[RAILhub] Failed to fetch Luarmor loader. Check your internet/VPN connection.')
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/3f62d7aaa8a84c46cfa17d7f4ca7eb07.lua"))()
